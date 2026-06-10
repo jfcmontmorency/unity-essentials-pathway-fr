@@ -1,0 +1,1683 @@
+{
+  "Tutorial Welcome Page.asset": [
+    "Unity Essentials Guided Project",
+    "Welcome to the Unity Essentials in-Editor Pathway!",
+    "\"Designed for anyone new to Unity, this guided learning journey",
+    "Close",
+    "Start Mission 1"
+  ],
+  "TutorialsProject.asset": [
+    "UNITY ESSENTIALS",
+    "Master the basics of creating with Unity"
+  ],
+  "M_03_Audio/Tutorials 3.0 Audio-Essentials.asset": [
+    "3 |  Audio Essentials",
+    "Implement spatial 3D audio in a kitchen scene that immerses the",
+    "1 - Create an immersive soundscape",
+    "Bring a kitchen scene to life with audio, including some background",
+    "'2 - Audio Essentials: More things to try'",
+    "'Further develop your project and skills with optional challenges"
+  ],
+  "M_03_Audio/3.2 - Audio MTTT/Step_3.2.1.asset": [
+    "Overview",
+    "\"Try these optional activities to challenge yourself, build",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.2 - Audio MTTT/Step_3.2.2.asset": [
+    "'Easy: Add a humming sound coming from the refrigerator'",
+    "\"To fully round out the kitchen soundscape, you can add another",
+    "Instructions",
+    "\"<b>1.</b>  Add an <b>Audio Source</b> component to the refrigerator",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.2 - Audio MTTT/Step_3.2.3.asset": [
+    "'Medium: Source some new background music'",
+    "\"You can personalize your project by adding your own background",
+    "Instructions",
+    "\"<b>1.</b>  Browse the <a href=\\\"https://assetstore.unity.com/\\\">Unity",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.2 - Audio MTTT/Step_3.2.4.asset": [
+    "'Expert: Experiment with reverb zones'",
+    "\"A reverb zone in Unity is a spatial audio effect that simulates",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, right-click and",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.2 - Audio MTTT/Step_3.2.5.asset": [
+    "Continue to the next Mission",
+    "\"You did it! Whether you tackled one challenge, completed",
+    "'Instruction '",
+    "'<b>1.</b> Go to <a href=\"https://learn.unity.com/pathway/unity-essentials-in-editor/unit/audio-essentials/tutorial/complete-mission-3-in-the-editor?version=6.3#66c3aa93edbc2a1c2ee4a7dc\">Complete",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.2 - Audio MTTT/Tut_3.2.asset": [
+    "'Audio Essentials: More things to try'"
+  ],
+  "M_03_Audio/3.1/Step_3.1.1.asset": [
+    "Mission overview",
+    "\"In this Audio Mission, you will learn the fundamentals of",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.1/Step_3.1.2.asset": [
+    "Open the kitchen scene and enter Play mode",
+    "\"In this step, you'll just explore the silent kitchen scene.",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, in the <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.1/Step_3.1.3.asset": [
+    "Add a pot to the stove",
+    "\"Now you\\u2019ll add a pot to the stove in the kitchen. The",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.1/Step_3.1.4.asset": [
+    "Add a boiling sound",
+    "\"Now it\\u2019s time to add an <b>Audio Source</b> component,",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy window</b>, select the <b>Boiling_Pot</b>",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.1/Step_3.1.5.asset": [
+    "Make it a 3D Audio Source",
+    "\"In real life, sounds change in volume in each ear based",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Boiling Pot</b> GameObject\\u2019s <b>Audio",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.1/Step_3.1.6.asset": [
+    "Add background music",
+    "\"In this step you'll add background music, which will set",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, right-click in",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.1/Step_3.1.7.asset": [
+    "Add random bird sounds outside",
+    "\"To further enrich the soundscape of your kitchen scene,",
+    "Instructions",
+    "\"<b>1.</b>  Create a new <b>Audio Source</b> in your scene",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.1/Step_3.1.8.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on enriching your kitchen scene with immersive",
+    "Instructions",
+    "Proceed to the next tutorial, which includes optional challenges",
+    "Next",
+    "Done"
+  ],
+  "M_03_Audio/3.1/Tut 3.1.asset": [
+    "Create an immersive soundscape"
+  ],
+  "M_04_Prog/Tutorials 4.0.asset": [
+    "4 |  Programming Essentials",
+    "'Learn the basics of C# to program an experience where the player",
+    "1 - Add a movement script",
+    "Select the player character and create your first script that",
+    "2 - Create a rotating collectible",
+    "Program your first line of code from scratch to make your collectible",
+    "3 - Collect the collectibles",
+    "Make each collectible disappear and spawn a cool particle effect",
+    "'4 - Programming Essentials: More things to try'",
+    "'Further develop your project and skills with optional challenges"
+  ],
+  "M_04_Prog/4.2/Step_4.2.1.asset": [
+    "Overview",
+    "\"In the last tutorial, you copy and pasted code into a new",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.2/Step_4.2.2.asset": [
+    "Add a collectible GameObject in front of the player",
+    "\"The first step is adding a collectible item in front of",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.2/Step_4.2.3.asset": [
+    "Create and apply a new Collectible script",
+    "\"In this step, you\\u2019ll create a new empty script. This",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to the",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.2/Step_4.2.4.asset": [
+    "Review the structure of the default script",
+    "\"Before you start coding, take a minute to review the structure",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, double-click the",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.2/Step_4.2.5.asset": [
+    "Plan your rotation code",
+    "\"Before writing your first line of code, let\\u2019s take",
+    "Instructions",
+    "\"<b>1.</b>  Select the collectible object and frame it in",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.2/Step_4.2.6.asset": [
+    "Add your first line of code to rotate the collectible",
+    "\"It's time to add continuous rotation from your <b>Collectible</b>",
+    "Instructions",
+    "\"<b>1.</b>  Open the <b>Collectible</b> script in the script",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.2/Step_4.2.7.asset": [
+    "Reduce speed to a decimal float value",
+    "\"You might notice that the collectible rotates really quickly.",
+    "Instructions",
+    "\"<b>1.</b>  Reopen the <b>Collectible</b> script in your",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.2/Step_4.2.8.asset": [
+    "Declare new rotation speed variable",
+    "\"In this step, you will enhance the flexibility of the rotation",
+    "Instructions",
+    "\"<b>1.</b>  Open the <b>Collectible</b> script in your script",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.2/Step_4.2.9.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on writing your first line of code to make",
+    "Instructions",
+    "\"Proceed to the next tutorial where you'll finalize the living",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.2/Tut_4.2.asset": [
+    "Create a rotating collectible"
+  ],
+  "M_04_Prog/4.3/Step_4.3.1.asset": [
+    "Overview",
+    "\"In the previous tutorial, you wrote your first line of code",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Step_4.3.10.asset": [
+    "Restrict collisions to the player only",
+    "\"When you spread collectibles around the room, you may have",
+    "Instructions",
+    "\"<b>1.</b>  Select the player GameObject, open the <b>Tag</b>",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Step_4.3.11.asset": [
+    "Declutter the Hierarchy",
+    "You now have a lot of collectible objects in your scene,",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select the first",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Step_4.3.12.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on completing your interactive living room",
+    "Instructions",
+    "Proceed to the next tutorial, which includes optional challenges",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Step_4.3.2.asset": [
+    "Allow the player to go through the collectible",
+    "\"Right now, the collectible is like an immovable rock \\u2014",
+    "Instructions",
+    "\"<b>1.</b>  Make sure that the collectible is positioned",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Step_4.3.3.asset": [
+    "Add the OnTriggerEnter function",
+    "\"In this step, you\\u2019ll write code to detect when the",
+    "Instructions",
+    "\"<b>1.</b>  Reopen the <b>Collectible</b> script in your",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Step_4.3.4.asset": [
+    "Write a comment",
+    "\"<b>Comments</b> are non-executable lines in your code that",
+    "Instructions",
+    "\"<b>1.</b>  In your script, navigate to the <b>OnTriggerEnter</b>",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Step_4.3.5.asset": [
+    "Destroy the collectible",
+    "In this step, you'll make the collectible disappear when",
+    "Instructions",
+    "\"<b>1.</b>  Inside the <b>OnTriggerEnter</b> method, press",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Step_4.3.6.asset": [
+    "Explore particle effect options",
+    "\"You probably noticed that collecting the object was not",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Step_4.3.7.asset": [
+    "Create and assign a new variable for the Particle",
+    "\"Variables store data that you can reference and manipulate",
+    "Instructions",
+    "\"<b>1.</b>  Open your <b>Collectible</b> script in your script",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Step_4.3.8.asset": [
+    "Instantiate the particle",
+    "\"<b>Instantiating</b> an object in Unity means creating a",
+    "Instructions",
+    "\"<b>1.</b>  Inside the <b>OnTriggerEnter</b> method, press",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Step_4.3.9.asset": [
+    "Create an interesting path of collectibles",
+    "\"With your collectible now completely functional, you\\u2019re",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Scene</b> view, make sure you are using",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.3/Tut_4.3.asset": [
+    "Collect the collectible"
+  ],
+  "M_04_Prog/4.4/Step_4.4.1.asset": [
+    "Overview",
+    "\"Try these optional activities to challenge yourself, build",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.4/Step_4.4.2.asset": [
+    "'Easy: Add a jump ability'",
+    "\"The ability for a player character to jump unlocks limitless",
+    "Instructions",
+    "\"<b>1.</b>  Open the <b>PlayerController</b> script in your",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.4/Step_4.4.3.asset": [
+    "'Expert: Make the door open when the player approaches'",
+    "\"The player is currently trapped in the living room. It would",
+    "Instructions",
+    "\"<b>1.</b>  Create a new script in the <b>Unity Essentials</b>",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.4/Step_4.4.4.asset": [
+    "'Medium: Use generative AI to simulate sunrise and sunset'",
+    "\"You\\u2019d be amazed at how much you can accomplish with",
+    "Instructions",
+    "\"<b>1.</b>  Head over to your generative AI tool of choice",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.4/Step_4.4.5.asset": [
+    "Continue to the next Mission",
+    "\"You did it! Whether you tackled one challenge, completed",
+    "Instructions",
+    "'<b>1.</b> Go to <a href=\"https://learn.unity.com/pathway/unity-essentials-in-editor/unit/programming-essentials/tutorial/complete-mission-4-in-the-editor?version=6.3#66c3abd4edbc2a1c3b17f914\">Complete",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.4/Tut_4.4.asset": [
+    "'Programming Essentials: More things to try'"
+  ],
+  "M_04_Prog/4.1/Step_4.1.0.asset": [
+    "Mission overview",
+    "\"In this Mission, you\\u2019ll program a simple interactive",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.1/Step_4.1.1.asset": [
+    "Tutorial overview",
+    "\"In this first tutorial, you\\u2019ll add your first lines",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.1/Step_4.1.10.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on adding your first script to control the",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.1/Step_4.1.2.asset": [
+    "Open the programming scene",
+    "The first thing you need to do is open the new scene for",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity_Essentials</b>",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.1/Step_4.1.3.asset": [
+    "'Add a player to the scene '",
+    "\"The next step is to add a player to the scene. This player",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.1/Step_4.1.4.asset": [
+    "Create a new PlayerController script",
+    "\"It is time to create your first C# script! \\n\\n<b>C#</b>",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.1/Step_4.1.5.asset": [
+    "Apply the script to the Player GameObject",
+    "\"Next, you'll apply your script to the player object. \\n\\nHere's",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, find the <b>PlayerController</b>",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.1/Step_4.1.6.asset": [
+    "Open the PlayerController script in a script editor",
+    "\"Unity doesn\\u2019t allow you to edit code directly in the",
+    "Instructions",
+    "\"<b>1.</b>  Locate the <b>PlayerController</b> script in",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.1/Step_4.1.7.asset": [
+    "Copy and paste code and save",
+    "\"In this step, you will infuse life into your player character",
+    "Instructions",
+    "\"<b>1.</b>  In your IDE, in the <b>PlayerController.cs</b>",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.1/Step_4.1.8.asset": [
+    "Set the camera as a child of the player",
+    "\"Right now, the camera is stationary, making the experience",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, locate the <b>Main",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.1/Step_4.1.9.asset": [
+    "Edit player properties in Play mode",
+    "'Editing player properties while in Play mode is a dynamic",
+    "Instructions",
+    "\"<b>1.</b>  Enter Play mode, then select your player character",
+    "Next",
+    "Done"
+  ],
+  "M_04_Prog/4.1/Tut 4.1.asset": [
+    "Add a movement script"
+  ],
+  "M_06_Pub/Tutorials 6.0.asset": [
+    "6 |  Publishing Essentials",
+    "Combine all of your skills and all of your scenes together into",
+    "1- Build your portfolio project",
+    "Create a main menu scene to access all your work from one place.",
+    "2 - Publish to WebGL",
+    "Publish your project as a WebGL build so you can easily share",
+    "'3 - Challenge: Add a bonus scene'",
+    "'Create a brand new unique bonus scene to your project to make",
+    "4 - Capture a video of your project",
+    "\"Use Unity\\u2019s <b>Recorder</b> package to capture and export",
+    "5 - Share your project",
+    "Share your work to get credit for completing the entire Pathway."
+  ],
+  "M_06_Pub/6.1/Step_6.1.0.asset": [
+    "Mission overview",
+    "\"It's time to collect all your good work together into a",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.1/Step_6.1.1.asset": [
+    "Tutorial overview",
+    "\"In this first tutorial, you\\u2019ll customize a main menu",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.1/Step_6.1.2.asset": [
+    "'Explore the Main Menu scene '",
+    "\"First, let\\u2019s open the main menu template scene and",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.1/Step_6.1.3.asset": [
+    "Add your name",
+    "You can personalize the <b>Main Menu</b> scene with your",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, expand <b>Canvas</b>",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.1/Step_6.1.4.asset": [
+    "Design the menu scene",
+    "\"Your <b>Main Menu</b> scene is what people will see when",
+    "Instructions",
+    "\"<b>1.</b>  To design this scene more efficiently, try positioning",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.1/Step_6.1.5.asset": [
+    "Configure the scenes in the build",
+    "\"In Unity, a <b>build</b> refers to the process of packaging",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>Unity",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.1/Step_6.1.6.asset": [
+    "Configure the Player Settings",
+    "\"The <b>Player Settings</b> menu allows you to configure",
+    "Instructions",
+    "\"<b>1.</b>  Open the <b>Build Profiles</b> window again by",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.1/Step_6.1.7.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on packaging up all your scenes into a single",
+    "Instructions",
+    "Proceed to the next tutorial where you'll build your project",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.1/Tut 6.1.asset": [
+    "Build your portfolio project"
+  ],
+  "M_06_Pub/6.2/6.2.1.asset": [
+    "Overview",
+    "\"Publishing a Unity project lets you share your game on different",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.2/6.2.2.asset": [
+    "Switch to the Web platform",
+    "\"Unity allows you to publish a single project to many different",
+    "Instructions",
+    "\"<b>1.  Select the Web platform:</b>\\n\\n\\_\\_\\_\\_<b>\\u2022</b>",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.2/6.2.3.asset": [
+    "Build your project",
+    "Page title",
+    "\"Now that you've switched platforms, you can create a build",
+    "Instructions",
+    "\"<b>1.  Initiate the build:</b>\\n\\n\\_\\_\\_\\_<b>\\u2022</b>",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.2/6.2.4.asset": [
+    "Publish to Unity Play",
+    "Page title",
+    "With your build complete, you're ready to publish it to <b>Unity",
+    "Instructions",
+    "\"<b>1.  Zip up your build folder:</b>\\n\\n\\_\\_\\_\\_<b>\\u2022</b>",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.2/6.2.5.asset": [
+    "Test your game",
+    "Page title",
+    "\"Now that your game is published, it\\u2019s time to try it",
+    "Instructions",
+    "\"<b>1.  Play the game on a desktop browser:</b>\\n\\n\\_\\_\\_\\_<b>\\u2022</b>",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.2/Tut 6.2.asset": [
+    "Publish to WebGL"
+  ],
+  "M_06_Pub/6.5/6.5.1.asset": [
+    "Overview",
+    "\"You have completed all the work for this entire Pathway,",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.5/6.5.2.asset": [
+    "Share Your Work on Unity Learn and Complete the Essentials Pathway",
+    "\"Here's where you\\u2019ll upload your screen recording or",
+    "Instructions",
+    "\"<b>1.</b>  Go to the <a href=\\\"https://learn.unity.com/pathway/unity-essentials-in-editor/unit/publishing-essentials/tutorial/complete-mission-6-in-the-editor?version=6.3#66c3b015edbc2a18fb172e9c\\\">Complete",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.5/Tut 6.5.asset": [
+    "Share your project"
+  ],
+  "M_06_Pub/6.4/6.4.1.asset": [
+    "Overview",
+    "\"Recording a video of your application is an excellent way",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.4/6.4.2.asset": [
+    "Add the Recorder package",
+    "\"You\\u2019ll add the <b>Recorder</b> package using the <b>Package",
+    "Instructions",
+    "\"<b>1.</b>  Access the <b>Package Manager</b> from the main",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.4/6.4.3.asset": [
+    "Record the action",
+    "\"With the Unity <b>Recorder</b> package installed, you can",
+    "Instructions",
+    "\"<b>1.</b>  Select <b>Add Recorder</b> > <b>Movie.</b>\\n\\n<b>2.</b>",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.4/6.4.4.asset": [
+    "Capture a video with external software",
+    "Page title",
+    "\"Unity\\u2019s <b>Recorder</b> package is perfect for capturing",
+    "Instructions",
+    "\"Take a screen recording showcasing your project and save",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.4/6.4.5.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on getting some high quality footage of",
+    "Instructions",
+    "Proceed to the next tutorial where you'll have a chance to",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.4/Tut_6.4.asset": [
+    "Capture a video of your project"
+  ],
+  "M_06_Pub/6.3/6.3.1.asset": [
+    "Overview",
+    "\"All of the optional challenges for this final section of",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.3/6.3.2.asset": [
+    "Set up the bonus scene",
+    "\"If you choose to create a personalized bonus scene in your",
+    "Instructions",
+    "\"<b>1.</b>  If the <b>0_MainMenu_Scene</b> is not already",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.3/6.3.3.asset": [
+    "Option 1 - Combine all of your 3D rooms together",
+    "\"You\\u2019ve created three separate 3D rooms that each showcase",
+    "Instructions",
+    "\"<b>1.</b>  Open the kid\\u2019s room scene with the bouncing",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.3/6.3.4.asset": [
+    "Option 2 - Create your own personal art gallery",
+    "\"A 3D gallery where you\\u2019ve curated every piece of art",
+    "Instructions",
+    "\"<b>1.</b>  Open the <b>6_Bonus_Custom_Scene</b>. \\n\\n<b>2.</b>",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.3/6.3.5.asset": [
+    "Option 3 - Create a 3D adventure game",
+    "You can create a new 3D adventure minigame with your own",
+    "Instructions",
+    "\"<b>1.</b>  Open the <b>6_Bonus_Custom_Scene.</b> \\n\\n<b>2.</b>",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.3/6.3.6.asset": [
+    "Proceed to the next tutorial",
+    "No matter if you chose to tackle a single challenge, complete",
+    "Instructions",
+    "\"Proceed to the next tutorial where you'll use Unity\\u2019s",
+    "Next",
+    "Done"
+  ],
+  "M_06_Pub/6.3/Tut_6.3.asset": [
+    "'Challenge: Add a bonus scene'"
+  ],
+  "M_01_Editor/Tutorial 1.asset": [
+    "1 |  Editor Essentials",
+    "Explore a playground scene and design a mural to get comfortable",
+    "1 - Explore the Editor interface",
+    "Jump into your first Unity scene and familiarize yourself with",
+    "2 - Master 3D scene navigation",
+    "'Complete a scavenger hunt through the playground to learn",
+    "3 - Pass the <b>Scene</b> view flying test",
+    "'Fly through rings around the playground and to your <b>Scene</b>",
+    "4 - Design a mural in the Scene view",
+    "Use the move and rotate tools in the <b>Scene</b> view to create",
+    "'5 - Editor Essentials: More things to try'",
+    "'Further develop your project and skills with optional challenges"
+  ],
+  "M_01_Editor/1.1/Step_1.1.0.asset": [
+    "Mission overview",
+    "\"This tutorial series introduces you to the essential skills",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.1/Step_1.1.1.asset": [
+    "Tutorial overview",
+    "\"In this first exercise, you\\u2019ll explore the most commonly",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.1/Step_1.1.2.asset": [
+    "Open a scene from the Project window",
+    "\"The <b>Project</b> window is where you can find all the",
+    "Instructions",
+    "\"<b>1.</b>  Locate the slider at the bottom right corner",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.1/Step_1.1.3.asset": [
+    "Explore the scene contents with the Hierarchy window",
+    "\"Did you notice that the <b>Hierarchy</b> window, which is",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, double-click",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.1/Step_1.1.4.asset": [
+    "Move around 3D space in the Scene view",
+    "\"In the center of the default Unity Editor layout is the",
+    "Instructions",
+    "\"<b>1.</b>  With your cursor over the <b>Scene</b> view,",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.1/Step_1.1.5.asset": [
+    "Use the Pan tool",
+    "'By default, there is a floating toolbar in the upper-left",
+    "Instructions",
+    "\"<b>1.</b>  In the Hierarchy window, double-click the <b>Stairs</b>",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.1/Step_1.1.6.asset": [
+    "Enter Play mode in Game view",
+    "\"If the <b>Scene</b> view is like a movie set, then the <b>Game</b>",
+    "Instructions",
+    "\"<b>1.</b>  Select the <b>Play</b> button at the top center",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.1/Step_1.1.7.asset": [
+    "\"Edit the GameObjects\\u2019 properties in the Inspector\"",
+    "\"The <b>Inspector</b> window is where you\\u2019ll find and",
+    "Instructions",
+    "\"<b>1.</b>  Select one of the GameObjects in the <b>Hierarchy</b>",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.1/Step_1.1.8.asset": [
+    "Save your scene",
+    "\"Unity doesn't automatically save your scene. Make a habit",
+    "Instructions",
+    "\"To save your scene, press <b>Ctrl+S</b> <b>(macOS: Cmd+S).</b>\\n\\nIf",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.1/Step_1.1.9.asset": [
+    "Review and proceed to the next tutorial",
+    "Page title",
+    "\"Congratulations on completing this first guided tutorial",
+    "Instructions",
+    "Proceed to the next tutorial where you'll explore a playground",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.1/Tutorial 1.1.asset": [
+    "'Explore the Editor interface '"
+  ],
+  "M_01_Editor/1.4/Step_1.4.1 - Overview.asset": [
+    "Overview",
+    "\"You're now much more comfortable navigating in the <b>Scene</b>",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.4/Step_1.4.10 - Save your scene.asset": [
+    "Save your scene",
+    "\"You don\\u2019t want to lose any of the hard work you\\u2019ve",
+    "Instructions",
+    "\"To save your scene, press <b>Ctrl+S</b> (macOS: <b>Cmd+S</b>).",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.4/Step_1.4.11 -  Review and proceed to the next tutorial.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on completing the mural in the playground!",
+    "Instructions",
+    "Proceed to the next tutorial, which includes optional challenges",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.4/Step_1.4.2 - Get a top view of the mural.asset": [
+    "Get a top view of the mural",
+    "\"First, you\\u2019ll want to get into an optimal vantage point",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select the <b>Mural</b>",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.4/Step_1.4.3 - Select the Move tool with global coordinates.asset": [
+    "Select the Move tool with global coordinates",
+    "\"The <b>Move</b> tool allows you to drag objects around the",
+    "Instructions",
+    "\"<b>1.</b>  Select the <b>Move</b> tool, which is the second",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.4/Step_1.4.4 - Move the first large piece.asset": [
+    "Move the first large piece",
+    "\"Your next task is to begin the actual assembly of your mural,",
+    "Instructions",
+    "\"<b>1.</b>  Ensure the <b>Move</b> tool is still selected",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.4/Step_1.4.5 - Rotate the first piece.asset": [
+    "Rotate the first piece",
+    "\"Now that your first puzzle piece is positioned, the next",
+    "Instructions",
+    "\"<b>1.</b>  Select the <b>Rotate</b> tool to activate it.",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.4/Step_1.4.6 - Move the next piece with shortcuts.asset": [
+    "Move the next piece with shortcuts",
+    "\"Up until now, you've been selecting the <b>Move</b> and",
+    "Instructions",
+    "\"<b>1.</b>  With your cursor in the <b>Scene</b> view, press",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.4/Step_1.4.7 - Move the next piece on a plane in isometric view.asset": [
+    "Move the next piece on a plane in isometric view",
+    "\"For the next piece, you'll optimize your workflow even more!",
+    "Instructions",
+    "\"<b>1.</b>  With the <b>Move</b> tool active, select the",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.4/Step_1.4.8 - Complete your mural.asset": [
+    "Complete your mural",
+    "\"With all your new workflows, you're ready to complete your",
+    "Instructions",
+    "Continue moving and rotating the remaining pieces until your",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.4/Step_1.4.9 - Hide the reference image.asset": [
+    "Hide the reference image",
+    "\"If you've been using the reference image during your work,",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, locate and select",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.4/Tutorial 1.4 - Create a mural.asset": [
+    "Design a mural in the Scene view"
+  ],
+  "M_01_Editor/1.3/Step_1.3.1 - Overview.asset": [
+    "Overview",
+    "\"There\\u2019s no such thing as being too comfortable moving",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.3/Step_1.3.2 - Move to the start of the rings course.asset": [
+    "Move to the start of the rings course",
+    "\"Before you begin going through the rings, let\\u2019s activate",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select the <b>Rings</b>",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.3/Step_1.3.3 - Frame, Orbit, Zoom through the rings course.asset": [
+    "Frame, Orbit, Zoom through the rings course",
+    "\"First, you\\u2019ll go through the rings using the trusty",
+    "Instructions",
+    "\"<b>1.</b>  Zoom through the center of the ring using the",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.3/Step_1.3.4 - Fly through the rings course.asset": [
+    "Fly through the rings course",
+    "Page title",
+    "\"Now, you\\u2019ll test your Flythrough mode skills to go",
+    "Instructions",
+    "\"<b>1.</b>  Once you've Frame, Orbit, Zoomed your way through,",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.3/Step_1.3.5 - Hide the rings.asset": [
+    "Hide the rings",
+    "When you've finished going through the rings with Frame,",
+    "Instructions",
+    "'<b>1.</b>  In the <b>Hierarchy</b> window, select the <b>Rings</b>",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.3/Step_1.3.6 - Review and proceed to the next tutorial.asset": [
+    "Review and proceed to the next tutorial",
+    "Page title",
+    "\"Congratulations on successfully completing the <b>Scene</b>",
+    "Instructions",
+    "\"Proceed to the next tutorial, where you\\u2019ll learn to",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.3/Tutorial 1.3 - Design a Mural in Scene view.asset": [
+    "Pass the Scene view flying test"
+  ],
+  "M_01_Editor/1.2/Step_1.2.1 - Overview.asset": [
+    "Overview",
+    "\"Navigating 3D space in the <b>Scene</b> view is an absolutely",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Step_1.2.10.asset": [
+    "Use the Scene view gizmos to reveal the final hidden number",
+    "\"The <b>Scene</b> view gizmos \\u2014 which look like a series",
+    "Instructions",
+    "\"<b>1.</b>  To be able to see the <b>Scene</b> view gizmos",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Step_1.2.11 - Enter the correct code in Play mode.asset": [
+    "Enter the correct code in Play mode",
+    "\"Congratulations! If you made it here, you\\u2019ve found",
+    "Instructions",
+    "\"<b>1.</b>  Press the <b>Play</b> button to enter Play mode",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Step_1.2.12 - Review and proceed to the next tutorial.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on successfully navigating the <b>Scene</b>",
+    "Instructions",
+    "Proceed to the next tutorial to fly through rings around",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Step_1.2.2 - Open the playground scene.asset": [
+    "Open the playground scene",
+    "To get started, you'll first need to open the <b>Playground</b>",
+    "Instructions",
+    "'<b>1.</b>  In the <b>Project</b> window, open <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Step_1.2.3 -  Frame the four playground areas.asset": [
+    "Frame the four playground areas",
+    "\"Remember, the <b>Hierarchy</b> window represents the structure",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, locate the <b>Playground_Areas</b>",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Step_1.2.4 - Use Flythrough mode in Scene view.asset": [
+    "Use Flythrough mode in the Scene view",
+    "\"In the previous tutorial, you used the arrow keys to move",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Scene</b> view, press the right mouse",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Step_1.2.5 - Open the Keyboard shortcut reference sheet.asset": [
+    "Open the Keyboard shortcut reference sheet",
+    "The Unity Editor has a lot of keyboard shortcuts. While you're",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to the",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Step_1.2.6 - Enter Play mode and enter an incorrect code.asset": [
+    "Enter Play mode and enter an incorrect code",
+    "\"Now that you have a basic understanding of how to navigate",
+    "Instructions",
+    "\"<b>1.</b>  Press <b>Play</b> to enter Play mode and locate",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Step_1.2.7.asset": [
+    "Use Flythrough mode to find the number on the swingset",
+    "'In this step, you''ll practice using Flythrough mode to",
+    "Instructions",
+    "\"<b>1.</b>  Activate Flythrough mode in the <b>Scene</b>",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Step_1.2.8.asset": [
+    "Frame and zoom to find the second number inside the grill",
+    "\"<b>Framing</b> an object centers it in the <b>Scene</b>",
+    "Instructions",
+    "\"<b>1.</b>  Select the <b>Move</b> tool in the <b>Scene</b>",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Step_1.2.9.asset": [
+    "Orbit around the play structure to find the third number",
+    "\"<b>Orbiting</b> is an essential navigation technique that",
+    "Instructions",
+    "\"<b>1.</b>  If you are still inside the grill, zoom out and",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.2/Tutorial 1.2 - Master 3D scene navigation.asset": [
+    "Master 3D scene navigation"
+  ],
+  "M_01_Editor/1.5/Step_1.5.1 - Overview.asset": [
+    "Overview",
+    "\"Try these optional activities to challenge yourself, build",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.5/Step_1.5.2 - Easy - Q and E.asset": [
+    "'Easy: Complete the rings flythrough using Q and E'",
+    "\"In addition to the main <b>WASD</b> keys for moving in Flythrough",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, re-activate the",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.5/Step_1.5.3 - Medium - Make another mural.asset": [
+    "'Medium: Make another mural'",
+    "\"The best way to get comfortable with Unity is practice,",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, use the foldout",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.5/Step_1.5.4 - Expert - Tube slide.asset": [
+    "'Expert: Put together the tube slide'",
+    "\"You may have noticed an inactive GameObject in the <b>Hierarchy</b>",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select the parent",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.5/Step_1.5.5 - Continue to the next Mission.asset": [
+    "Continue to the next Mission",
+    "\"You did it! Whether you tackled one challenge, completed",
+    "Instructions",
+    "\"<b>1.</b> Go to <a href=\\\"https://learn.unity.com/pathway/unity-essentials-in-editor/unit/editor-essentials/tutorial/complete-mission-1-in-the-editor?version=6.3#69c549ff1c21596c234cf50a\\\">Complete",
+    "Next",
+    "Done"
+  ],
+  "M_01_Editor/1.5/Tutorial 1.5 - Editor Essentials More things to try.asset": [
+    "'Editor Essentials: More things to try'"
+  ],
+  "M_05_2D/Tutorials 5.0 2D-Essentials.asset": [
+    "5 |  2D Essentials",
+    "Learn how developing for 2D differs from 3D as you create a 2D",
+    "1 - Set up a 2D Room",
+    "Set up the 2D player character that the user can move around",
+    "2 - Complete your 2D Puzzle Game",
+    "Fill out the 2D room with pushable furniture, collectibles,",
+    "3 - Add an animated pet",
+    "Use the <b>Sprite Editor</b> window to animate a 2D cat or",
+    "'4 - 2D Essentials: More things to try'",
+    "'Further develop your project and skills with optional challenges"
+  ],
+  "M_05_2D/5.1/Step_5.1.0.asset": [
+    "Mission overview",
+    "\"In this 2D Mission, you'll create a top-down 2D version",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Step_5.1.1.asset": [
+    "Tutorial overview",
+    "In this first tutorial, you'll set up the 2D player character",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Step_5.1.10.asset": [
+    "Make the remaining walls",
+    "\"You have one wall done \\u2014 you just need three more!\"",
+    "Instructions",
+    "\"<b>1.</b>  Select the <b>Wall</b> GameObject you've already",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Step_5.1.11.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on setting up your first 2D scene with your",
+    "Instructions",
+    "Proceed to the next tutorial where you'll complete your 2D",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Step_5.1.2.asset": [
+    "Explore the 2D scene",
+    "\"The scene that you\\u2019ll start with represents a basic",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, go to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Step_5.1.3.asset": [
+    "Switch to 2D view",
+    "Unity offers a specialized 2D view of your scene. This view",
+    "Instructions",
+    "\"<b>1.</b>  Locate and select the <b>2D</b> button at the",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Step_5.1.4.asset": [
+    "Add your player character sprite",
+    "\"Just like you did in the living room scene, you\\u2019ll",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Step_5.1.5.asset": [
+    "Configure a Rigidbody 2D component",
+    "Unlike the <b>Rigidbody</b> component used for 3D objects,",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select the <b>Player</b>",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Step_5.1.6.asset": [
+    "Add the PlayerController2D script",
+    "\"Next, you\\u2019ll add a player controller script that allows",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Step_5.1.7.asset": [
+    "Lock your aspect ratio",
+    "\"<b>Aspect ratio</b> describes the relationship between the",
+    "Instructions",
+    "\"<b>1.</b> Enter <b>Play</b> mode again to test your game.",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Step_5.1.8.asset": [
+    "Add a wall",
+    "\"Now that you have your player in the room, you need walls",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, right-click and",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Step_5.1.9.asset": [
+    "Add 2D colliders",
+    "\"As you probably remember, colliders define the physical",
+    "Instructions",
+    "\"<b>1.</b>  Select the <b>Wall</b> GameObject in the <b>Hierarchy</b>",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.1/Tut 5.1.asset": [
+    "Set up a 2D room"
+  ],
+  "M_05_2D/5.2/Step_5.2.1.asset": [
+    "Overview",
+    "\"In this tutorial, you'll fill out the 2D room with furniture",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.2/Step_5.2.10.asset": [
+    "Add the UI prefab",
+    "\"In this step, you\\u2019ll introduce a User Interface (UI)",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.2/Step_5.2.11.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on completing your 2D scene! You created",
+    "Instructions",
+    "\"Proceed to the next tutorial, where you\\u2019ll use the",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.2/Step_5.2.2.asset": [
+    "Fill out the room",
+    "Now that your 2D room and player character are set up, the",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, go to the <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.2/Step_5.2.3.asset": [
+    "Add a rug on the correct layer",
+    "\"If you put a rug in your scene right now, it might sit on",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to the",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.2/Step_5.2.4.asset": [
+    "Make the furniture pushable",
+    "If you test your scene now, the player will be able to go",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select all furniture",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.2/Step_5.2.5.asset": [
+    "\"Increase the furniture\\u2019s drag\"",
+    "\"The furniture movement is not very realistic. Let's make",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select all the",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.2/Step_5.2.6.asset": [
+    "\"Increase the furniture\\u2019s mass\"",
+    "\"The furniture is coming to a stop once it\\u2019s pushed,",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Scene</b> view, adjust the mass of",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.2/Step_5.2.7.asset": [
+    "Add a collectible to the scene",
+    "\"With the room completely set up, you\\u2019re ready to introduce",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to the",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.2/Step_5.2.8.asset": [
+    "Design a level full of collectibles",
+    "\"You now have everything you need to transform this scene",
+    "Instructions",
+    "\"<b>1.</b>  Select the collectible object you've already",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.2/Step_5.2.9.asset": [
+    "Clean up the Hierarchy window",
+    "You probably noticed that your <b>Hierarchy</b> window is",
+    "Instructions",
+    "\"<b>1.</b>  Select all pushable furniture objects in the",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.2/Tut 5.2.asset": [
+    "Complete your 2D Puzzle Game"
+  ],
+  "M_05_2D/5.4/Step_5.4.1.asset": [
+    "Overview",
+    "\"Try these optional activities to challenge yourself, build",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.4/Step_5.4.2.asset": [
+    "'Easy: Play around with sprite colors'",
+    "\"When you made the walls from simple default square sprites,",
+    "Instructions",
+    "\"<b>1.</b>  From the <b>Hierarchy</b> window, select all",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.4/Step_5.4.3.asset": [
+    "'Expert: Make your level more challenging'",
+    "\"Designing a fun level is more difficult than people think.",
+    "Instructions",
+    "\"<b>1.</b>  Research \\u201CSokoban level\\u201D online for",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.4/Step_5.4.4.asset": [
+    "Continue to the next Mission",
+    "\"You did it! Whether you tackled one challenge, completed",
+    "Instructions",
+    "'<b>1.</b> Go to <a href=\"https://learn.unity.com/pathway/unity-essentials-in-editor/unit/2d-essentials/tutorial/complete-mission-5-in-the-editor?version=6.3#66c3ae63edbc2a18fb172e6e\">Complete",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.4/Tut_5.4.asset": [
+    "'2D Essentials: More things to try'"
+  ],
+  "M_05_2D/5.3/Step_5.3.1.asset": [
+    "Overview",
+    "\"In this tutorial, you\\u2019ll use the <b>Sprite Editor</b>",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.3/Step_5.3.2.asset": [
+    "Open the sprite sheet in the Sprite Editor",
+    "\"2D sprites are often animated using sprite sheets. A <b>sprite",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.3/Step_5.3.3.asset": [
+    "Slice your sprite sheet",
+    "\"The primary function of the <b>Sprite Editor</b> is to efficiently",
+    "Instructions",
+    "\"<b>1.</b>  From the <b>Slice</b> dropdown, keep the default",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.3/Step_5.3.4.asset": [
+    "Animate the sprite sheet",
+    "With your sprite sheet now neatly sliced into individual",
+    "Instructions",
+    "\"<b>1.</b>  Use the <b>Shift</b> or <b>Ctrl</b> (macOS: <b>Cmd</b>)",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.3/Step_5.3.5.asset": [
+    "Make the pet interactable",
+    "\"Just like you did with the furniture, you\\u2019ll need to",
+    "Instructions",
+    "\"<b>1.</b>  With the pet selected, add a <b>Circle Collider",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.3/Step_5.3.6.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on using the <b>Sprite Editor</b> to bring",
+    "Instructions",
+    "Proceed to the next tutorial, which includes optional challenges",
+    "Next",
+    "Done"
+  ],
+  "M_05_2D/5.3/Tut_5.3.asset": [
+    "Add an animated pet"
+  ],
+  "M_02_3D/Tutorial 2.0.asset": [
+    "2 |  3D Essentials",
+    "\"Create a kid\\u2019s room from scratch, including a bouncing",
+    "\"1 - Add furniture to the kid\\u2019s room\"",
+    "Open the bedroom scene and furnish it with various items to",
+    "2 - Make a bouncy ball",
+    "'Make a ball bounce off of a ramp toward the corner of the",
+    "3 - Make a tower of prefab blocks",
+    "Use new primitive shapes to build a balanced structure while",
+    "4 - Adjust the lights, background, and camera angle",
+    "Edit the lighting, change the background, and position your",
+    "'5 - 3D Essentials: More things to try'",
+    "Share your work with others completing the pathway and see"
+  ],
+  "M_02_3D/2.1/Step_2.1.0.asset": [
+    "Mission overview",
+    "\"In this tutorial series, you'll explore Unity's capabilities",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.1/Step_2.1.1.asset": [
+    "Tutorial overview",
+    "\"In this first tutorial, you\\u2019ll fill an empty room with",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.1/Step_2.1.2.asset": [
+    "Open the 3D Scene",
+    "\"To begin, you\\u2019ll open the empty 3D scene where you'll",
+    "Instructions",
+    "\"In the <b>Project</b> window, navigate to <b>_Unity Essentials</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.1/Step_2.1.3.asset": [
+    "Drag the bedroom prefab into the scene",
+    "\"Now, you'll add the main structure of the bedroom using",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, go to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.1/Step_2.1.4.asset": [
+    "' Position the bedroom at the origin'",
+    "\"For consistency and ease of design, you'll position the",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select the <b>01_Bedroom</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.1/Step_2.1.5.asset": [
+    "Add a bed to the bedroom",
+    "\"Next, you'll add a bed against the left wall of the room.",
+    "Instructions",
+    "\"<b>1.</b>  Navigate to <b>_Unity Essentials</b> > <b>Prefabs</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.1/Step_2.1.6.asset": [
+    "Decorate with more furniture",
+    "Personalize your bedroom by adding some more furniture. Use",
+    "Instructions",
+    "\"<b>1.</b>  From <b>_Unity Essentials</b> > <b>Prefabs</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.1/Step_2.1.7.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on completing the first steps on this room!",
+    "Instructions",
+    "Proceed to the next tutorial where you'll make a ball bounce",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.1/Tut_2.1.asset": [
+    "\"Add furniture to the kid\\u2019s room \""
+  ],
+  "M_02_3D/2.4/Step_2.4.1.asset": [
+    "Overview",
+    "\"In this tutorial, you will edit the sun, sky, and camera",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.4/Step_2.4.2.asset": [
+    "Adjust your camera",
+    "\"In Unity, the <b>Camera</b> GameObject is similar to a physical",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select the <b>Camera</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.4/Step_2.4.3.asset": [
+    "Align the camera with the perfect view",
+    "It can be tricky to get the camera perfectly aligned using",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Scene</b> view, use Flythrough mode",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.4/Step_2.4.4.asset": [
+    "Adjust your lighting",
+    "\"Lighting sets the mood and atmosphere of your scene. Unity's",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select the <b>Directional",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.4/Step_2.4.5.asset": [
+    "Edit the skybox",
+    "'A <b>skybox</b> in Unity is a type of virtual backdrop that",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.4/Step_2.4.6.asset": [
+    "Edit Playmode Tint",
+    "\"As you\\u2019ve heard a few times up to this point, when",
+    "Instructions",
+    "\"<b>1.</b>  From the main menu, select <b>Edit</b> > <b>Preferences</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.4/Step_2.4.7.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on setting up the lighting, skybox, and",
+    "Instructions",
+    "Proceed to the next tutorial, which includes optional challenges",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.4/Tut_2.4.asset": [
+    "Adjust the lights, background, and camera angle"
+  ],
+  "M_02_3D/2.3/Step_2.3.1.asset": [
+    "Overview",
+    "\"In this tutorial, you\\u2019ll create a few block towers",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Step_2.3.10.asset": [
+    "Turn the block tower into a prefab",
+    "\"The block tower you've created consists of multiple individual",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select the <b>Block_Tower</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Step_2.3.11.asset": [
+    "Adjust the ball's mass",
+    "With so many towers in your scene, the ball may once again",
+    "Instructions",
+    "'<b>1.</b>  Select the <b>Ball</b> GameObject.",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Step_2.3.12.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on creating a fun block tower experiment",
+    "Instructions",
+    "Proceed to the next tutorial where you'll edit the lighting,",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Step_2.3.2.asset": [
+    "Add a block and reset its Transform",
+    "\"You\\u2019re about to begin the construction of your block",
+    "Instructions",
+    "\"<b>1.</b>  At the top of the <b>Hierarchy</b> window, select",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Step_2.3.3.asset": [
+    "'Reposition and scale the block '",
+    "\"In this step, you\\u2019ll reposition the block so that it\\u2019s",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select the <b>Block</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Step_2.3.4.asset": [
+    "'Add Rigidbody Component '",
+    "\"In this step, you\\u2019ll add a <b>Rigidbody</b> component",
+    "Instructions",
+    "\"<b>1.</b>  With the <b>Block </b>GameObject selected, select",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Step_2.3.5.asset": [
+    "Create a Block Prefab",
+    "\"In this step, you\\u2019ll transform the <b>Block</b> GameObject,",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate inside",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Step_2.3.6.asset": [
+    "Create a tower from prefab blocks",
+    "\"Now you\\u2019ll use the block prefab you created to build",
+    "Instructions",
+    "\"<b>1.</b>  From the <b>Scene</b> view toolbars, locate the",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Step_2.3.7.asset": [
+    "Reduce the weight in prefab editing mode",
+    "\"You might have noticed that the ball had a hard time knocking",
+    "Instructions",
+    "\"<b>1.</b>  In the Unity Editor, locate your <b>Block</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Step_2.3.8.asset": [
+    "Add a material to the prefab",
+    "\"In this step, you'll change the block\\u2019s material using",
+    "Instructions",
+    "\"<b>1.</b>  Open the <b>Block</b> prefab in prefab editing",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Step_2.3.9.asset": [
+    "Organize blocks with a parent GameObject",
+    "\"In this step, you\\u2019ll address the clutter in your Unity",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, select the first",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.3/Tut_2.3.asset": [
+    "Make a tower of prefab blocks"
+  ],
+  "M_02_3D/2.2/Step_2.2.1.asset": [
+    "Overview",
+    "\"In this tutorial, you\\u2019ll create a ball that bounces",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Step_2.2.10.asset": [
+    "Add a ramp and test collision",
+    "\"In this step, you'll add a ramp that the ball can bounce",
+    "Instructions",
+    "\"<b>1.</b>   In the <b>Project</b> window, navigate to <b>Prefabs</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Step_2.2.11.asset": [
+    "Add a Collider to the ramp",
+    "\"You'll now fix the ramp by adding a collider component,",
+    "Instructions",
+    "\"<b>1.</b>  Select the ramp in your scene. \\n\\n<b>2.</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Step_2.2.12.asset": [
+    "Review and proceed to the next tutorial",
+    "\"Congratulations on making a ball bounce around your room",
+    "Instructions",
+    "Proceed to the next tutorial where you'll add a tower of",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Step_2.2.2.asset": [
+    "Create and rename a sphere",
+    "\"The first step in creating a bouncing ball is adding a simple",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Hierarchy</b> window, right-click in",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Step_2.2.3.asset": [
+    "\"Edit the sphere\\u2019s scale\"",
+    "\"The ball is currently way too big \\u2014 you need to make",
+    "Instructions",
+    "\"<b>1.</b>  Make sure the <b>Ball</b> GameObject is still",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Step_2.2.4.asset": [
+    "Position the ball in the air",
+    "\"Now you\\u2019re going to position the ball high above the",
+    "Instructions",
+    "\"<b>1.</b>  With the <b>Ball</b> GameObject still selected,",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Step_2.2.5.asset": [
+    "Create and apply a new material",
+    "\"The sphere primitive you added for the ball has a default",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, navigate to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Step_2.2.6.asset": [
+    "Adjust the material properties",
+    "\"With your custom material now applied to the ball, you\\u2019re",
+    "Instructions",
+    "\"<b>1.</b> Make sure that <b>Ball_Mat</b> material is selected",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Step_2.2.7.asset": [
+    "Add a Rigidbody and test",
+    "\"Now that your ball looks ready for action, it's time to",
+    "Instructions",
+    "\"<b>1.</b>  Select the <b>Play</b> button to enter Play mode",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Step_2.2.8.asset": [
+    "Create and apply a Physics Material",
+    "\"Your bouncy ball's bounce is probably pretty disappointing.",
+    "Instructions",
+    "\"<b>1.</b>  Right-click inside the <b>My Materials</b> folder,",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Step_2.2.9.asset": [
+    "Review the components",
+    "\"You have customized this ball a lot at this point. \\n\\nIn",
+    "Instructions",
+    "\"<b>1.</b>  Select the <b>Ball</b> GameObject in the <b>Hierarchy</b>",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.2/Tut_2.2.asset": [
+    "Make a bouncy ball"
+  ],
+  "M_02_3D/2.5/Step_2.5.1.asset": [
+    "Overview",
+    "\"Try these optional activities to challenge yourself, build",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.5/Step_2.5.2.asset": [
+    "'Easy: Make a perfect block tower with vertex snapping'",
+    "\"This optional challenge is classified as Easy difficulty.",
+    "Instructions",
+    "\"<b>1.</b>  Add a new <b>Block</b> prefab to a spot on the",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.5/Step_2.5.3.asset": [
+    "'Medium: Add different shaped prefab blocks'",
+    "\"This optional challenge is classified as Medium difficulty.",
+    "Instructions",
+    "\"<b>1.</b>  In the <b>Project</b> window, go to <b>_Unity",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.5/Step_2.5.4.asset": [
+    "'Expert: Add and frame custom artwork'",
+    "\"This optional challenge is classified as Expert difficulty.",
+    "Instructions",
+    "\"<b>1.</b>  Right-click in the <b>Hierarchy</b> window, select",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.5/Step_2.5.5.asset": [
+    "Continue to the next Mission",
+    "\"You did it! Whether you tackled one challenge, completed",
+    "'Instruction '",
+    "\"<b>1.</b> Go to <a href=\\\"https://learn.unity.com/pathway/unity-essentials-in-editor/unit/3d-essentials/tutorial/complete-mission-2-in-the-editor?version=6.3#66c3a56cedbc2a1c066c3c34\\\">Complete",
+    "Next",
+    "Done"
+  ],
+  "M_02_3D/2.5/Tutorial 2.5.asset": [
+    "'3D Essentials: More things to try'"
+  ]
+}

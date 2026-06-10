@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_4.2.8
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: Déclarer une nouvelle variable de vitesse de rotation
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 9
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 2800000, guid: 5e143ea7467c64b21a4d48dbcf1b4866, type: 3}
+      m_VideoUrl: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/4.2%20-%20Create%20a%20rotating%20collectible/4.2.8%20-%20Declare%20new%20rotation%20speed%20variable%20-%20VIDEO.webm
+      m_Video: {fileID: 32900000, guid: 5b69f4d6321874ec19173e92689ae1ad, type: 3}
+      m_Media:
+        m_ContentType: 2
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/4.2%20-%20Create%20a%20rotating%20collectible/4.2.8%20-%20Declare%20new%20rotation%20speed%20variable%20-%20VIDEO.webm
+        m_AutoStart: 0
+        m_Loop: 0
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: "Dans cette étape, vous allez améliorer la flexibilité du comportement de rotation en introduisant une <b>variable publique</b> dans votre script. \n\nUne variable en programmation est simplement une donnée nommée qui peut varier. En déclarant une variable publique pour la vitesse de rotation, vous permettrez à vous-même et à toute autre personne travaillant sur ce projet dans Unity d’ajuster facilement la vitesse de rotation directement depuis la fenêtre <b>Inspector</b> sans avoir besoin de modifier le script. \n\nCette pratique est un exemple de programmation de jeu efficace."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "<b>1.</b>  Ouvrez le script <b>Collectible</b> dans votre éditeur de script.\n\n<b>2.</b>  Au-dessus de la méthode <b>Start()</b>, mais après la première accolade ouvrante de votre script, utilisez la touche <b>Entrée</b> (macOS : <b>Retour</b>) pour ajouter quelques lignes vides afin de vous donner de l’espace pour taper. \n\n<b>Important :</b>  Regardez attentivement la vidéo de démonstration pour voir où placer ce code. Le placer dans la mauvaise section de votre script provoquera des erreurs. \n\n<b>3.</b>  Déclarez une nouvelle variable float publique avant la méthode <b>Start</b> en ajoutant la ligne : \n\n     <b>public float rotationSpeed;</b>\n\nCela crée une variable publique nommée <b>rotationSpeed</b> de type float. Le mot \u00AB public \u00BB (par opposition à \u00AB private \u00BB) rend cette valeur modifiable dans la fenêtre <b>Inspector</b>. \n\nUtiliser une minuscule pour le premier mot, mais des majuscules au début de tous les mots suivants est ce qu’on appelle le <b>camelCase,</b> une pratique courante pour nommer les variables. On l’appelle camelCase car cela ressemble un peu à un chameau vu de côté, avec des bosses au milieu du mot. \n\n<b>4.</b>  Remplacez maintenant la valeur de rotation codée en dur dans la méthode <b>Update()</b> par la nouvelle variable que vous venez de créer : \n\n     <b>transform.Rotate(0, rotationSpeed, 0);</b>\n\n<b>5.</b>  Enregistrez le script et revenez à le « Unity Editor ». Dans la fenêtre <b>Inspector</b>, vous verrez désormais la variable <b>rotationSpeed</b> dans la fenêtre <b>Inspector</b> lorsque vous sélectionnez l’objet collectible, dont la valeur est zéro par défaut. Vous remarquerez également qu’Unity a transformé votre variable camelCase <b>rotationSpeed</b> en <b>Rotation Speed</b> dans la fenêtre <b>Inspector</b> pour une meilleure lisibilité. \n\n<b>6.</b>  Dans la fenêtre <b>Inspector</b>, définissez la valeur <b>Rotation Speed</b> sur un nombre comme <b>0.5</b> pour contrôler la vitesse de rotation. Modifiez la valeur selon la vitesse de rotation que vous préférez.\n\nDésormais, si vous souhaitez ajuster cette valeur à l’avenir, vous n’avez pas besoin d’ouvrir un script ! Vous pouvez effectuer la modification directement dans la fenêtre <b>Inspector</b>. \n\n<b>Remarque :</b>  N’oubliez pas d’enregistrer votre scène après avoir quitté le <b>Play</b> mode."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

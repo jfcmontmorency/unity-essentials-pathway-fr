@@ -1,0 +1,20 @@
+Guide des raccourcis Unity
+
+Navigation dans la vue « Scène » :
+- Viser/Regarder autour : Maintenez le bouton droit de la souris enfoncé et glissez. Tout en maintenant ce bouton enfoncé, vous pouvez aussi utiliser les touches WASD (ou ZQSD sur un clavier AZERTY) pour vous déplacer, ainsi que Q/E (A/E sur AZERTY) pour descendre/monter.
+- Cadrer un objet (Focus) : Appuyez sur F dans la vue « Scène » ou double-cliquez sur un GameObject dans la fenêtre « Hiérarchie ».
+- Orbite (Rotation autour d'un point) : Maintenez la touche Alt (macOS : Option) enfoncée et glissez avec le bouton gauche de la souris.
+- Zoom : Utilisez la molette de la souris, ou maintenez la touche Alt (macOS : Option) enfoncée et glissez avec le bouton droit de la souris.
+- Mode navigation libre (Flythrough) : Maintenez le bouton droit de la souris enfoncé et utilisez les touches WASD (ainsi que les touches Q et E pour descendre et monter). (Note : s'adapte en ZQSD / AE sur un clavier français).
+
+Raccourcis des outils de la vue « Scène » :
+- Vue (Main) : Q
+- Déplacement (Move) : W
+- Rotation : E
+- Échelle (Scale) : R
+- Rectangle (Rect) : T
+- Transformation globale (Transform) : Y
+
+Raccourcis divers :
+- Annuler (Undo) : Ctrl+Z (macOS : Cmd+Z)
+- Sauvegarder : Ctrl+S (macOS : Cmd+S)

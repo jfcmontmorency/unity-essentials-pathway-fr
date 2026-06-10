@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_1.2.9
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: Orbitez autour de la structure de jeu pour trouver le troisième chiffre
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 9
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 2800000, guid: 8e353c415b281fa408b0768e3ac61eeb, type: 3}
+      m_VideoUrl: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/1.2%20-%20Master%203D%20Scene%20Navigation/1.2.9%20-%20Orbit%20around%20the%20play%20structure%20to%20find%20the%20third%20number%20-%20VIDEO_V2.webm
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 2
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/1.2%20-%20Master%203D%20Scene%20Navigation/1.2.9%20-%20Orbit%20around%20the%20play%20structure%20to%20find%20the%20third%20number%20-%20VIDEO_V2.webm
+        m_AutoStart: 0
+        m_Loop: 0
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: "<b>Orbiter</b> est une technique de navigation essentielle qui vous permet de faire pivoter votre vue autour d'un objet sélectionné, offrant une perspective à 360 degrés. \n\nOrbiter est différent de l'utilisation de l'outil View pour regarder autour de vous dans la scène, ce que vous faisiez précédemment en faisant un clic droit et en faisant glisser :\n\n• Utiliser l'outil View pour regarder autour de soi revient à bouger votre propre tête - votre position reste fixe, mais la rotation change.\n• Orbiter revient à tourner autour d'un objet tout en le regardant fixement - votre point focal reste le même, mais votre position change.\n\nDans cette étape, vous orbiterez autour de la structure de jeu et l'inspecterez par-dessous pour découvrir le troisième chiffre caché."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "<b>1.</b>  Si vous êtes encore à l'intérieur de la grille, dézoomez puis faites pivoter votre vue (clic droit et glisser) pour faire face à la structure de jeu avec un toboggan.\n\n<b>2.</b>  L'outil <b>Move</b> étant toujours sélectionné, cliquez directement sur la structure de jeu dans la vue <b>Scene</b> pour la sélectionner, puis appuyez sur <b>F</b> pour la cadrer dans la vue. \n\n<b>3.</b> Une fois la structure de jeu cadrée, maintenez <b>Alt</b> (macOS : <b>Option</b>), puis <b>cliquez gauche</b> et faites glisser votre souris pour orbiter autour de la structure de jeu. \n\nVous trouverez le troisième chiffre caché sous la structure de jeu.\n\n<b>4.</b> Après avoir noté le chiffre, orbitez à nouveau vers le haut pour obtenir une vue de face de la structure de jeu.\n\nBientôt, vous aurez tellement pratiqué le cadrage et l'orbitage que cela deviendra un automatisme. Vous avez également le « Guide des raccourcis Unity » pour vous aider à retenir toutes les façons de naviguer !"
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

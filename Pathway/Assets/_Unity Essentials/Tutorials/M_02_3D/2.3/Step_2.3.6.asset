@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_2.3.6
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: Créer une tour à partir de blocs prefab
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 9
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 2800000, guid: 5d9b383bb59954bacae1bb28d0a57427, type: 3}
+      m_VideoUrl: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/2.3%20-%20Make%20a%20tower%20of%20prefab%20blocks/2.3.6%20-%20Create%20a%20tower%20from%20prefab%20blocks%20-%20VIDEO.webm
+      m_Video: {fileID: 32900000, guid: 6c9c648152891450ba866c39018d9d02, type: 3}
+      m_Media:
+        m_ContentType: 2
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/2.3%20-%20Make%20a%20tower%20of%20prefab%20blocks/2.3.6%20-%20Create%20a%20tower%20from%20prefab%20blocks%20-%20VIDEO.webm
+        m_AutoStart: 0
+        m_Loop: 0
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: "Vous allez maintenant utiliser le Prefab de bloc que vous avez créé pour construire une petite tour dans votre scène Unity. Le processus de construction d'une tour met non seulement à l'épreuve votre capacité à utiliser efficacement les Prefabs, mais vous permet également d'expérimenter le positionnement d'objets dans Unity. \n\n<b>Remarque :</b> La tour n'a pas besoin d'être parfaite ! Tant qu'elle tient debout, elle fera l'affaire. En fait, elle sera peut-être même plus intéressante visuellement si elle n'est pas parfaitement alignée !"
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "<b>1.</b>  Dans les barres d'outils de la vue <b>Scene</b>, repérez le menu déroulant <b>Center / Pivot</b> et assurez-vous que <b>Center</b> est sélectionné.\n\nSi <b>Pivot</b> est actif, vos blocs se retrouveront à moitié enfoncés dans le sol à leur point de pivot.\n\n<b>2.</b>  Faites glisser plusieurs instances du Prefab <b>Block</b> depuis la Project window dans votre scène, en les positionnant pour former une tour.\n\n<b>Indice :</b> Pour vous assurer que vos blocs sont alignés, examinez la tour sous tous les angles. Elle peut parfois sembler alignée depuis un angle, mais pas depuis un autre. Essayez de cadrer le bloc sur lequel vous travaillez, puis faites pivoter la vue ou utilisez le gizmo de la vue <b>Scene</b> pour l'examiner sous différents angles.\n\n<b>3.</b>  Après avoir construit votre tour, passez en mode « Play » pour observer son comportement.\n\n<b>4.</b>  Quittez le mode « Play » et effectuez les ajustements nécessaires à la position des blocs pour affiner la stabilité ou le design de votre tour."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

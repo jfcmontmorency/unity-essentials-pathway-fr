@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89305aa391d1c5141bbe1628d930a2c5, type: 3}
+  m_Name: Tutorials 6.0
+  m_EditorClassIdentifier: 
+  Modified:
+    m_PersistentCalls:
+      m_Calls: []
+  ParentContainer: {fileID: 11400000, guid: 801cf8a0e199669469d6ab016c592df7, type: 2}
+  OrderInView: 5
+  BackgroundImage: {fileID: 2800000, guid: d2f61bc39aa4842f6b0308c054c07281, type: 3}
+  Title:
+    m_Untranslated: 6 |  Publication
+  Subtitle:
+    m_Untranslated: Combinez toutes vos compétences et toutes vos scènes en un seul projet de portfolio cohérent que vous pouvez partager avec d'autres.
+  Description:
+    m_Untranslated: 
+  ProjectLayout: {fileID: 102900000, guid: 337f070b8c61e93458a3035159475b94, type: 3}
+  Sections:
+  - OrderInView: 0
+    Heading:
+      m_Untranslated: 1- Créer votre projet de portfolio
+    Text:
+      m_Untranslated: Créez une scène de menu principal pour accéder à l'ensemble de votre travail depuis un seul endroit.
+    Metadata: 
+    Url: 
+    Image: {fileID: 2800000, guid: 5d10ccd80be9a4a038226a38ae714aec, type: 3}
+    Tutorial: {fileID: 11400000, guid: b7cb0baf577204dd2893ad1f890e0b7c, type: 2}
+  - OrderInView: 1
+    Heading:
+      m_Untranslated: 2 - Publier sur WebGL
+    Text:
+      m_Untranslated: Publiez votre projet en tant que build WebGL pour le partager facilement avec n'importe qui sur n'importe quel navigateur.
+    Metadata: 
+    Url: 
+    Image: {fileID: 2800000, guid: 12d6700e31dae4667967f37d82195383, type: 3}
+    Tutorial: {fileID: 11400000, guid: e724a911bee784ee3b860ca40a45f5f3, type: 2}
+  - OrderInView: 1
+    Heading:
+      m_Untranslated: '3 - Défi : Ajouter une scène bonus'
+    Text:
+      m_Untranslated: 'Créez une toute nouvelle scène bonus unique pour votre projet afin de démarquer votre portfolio. '
+    Metadata: 
+    Url: 
+    Image: {fileID: 2800000, guid: 1da32e4a4512a1346828a3569f3ec892, type: 3}
+    Tutorial: {fileID: 11400000, guid: edea13ca1499bdf44b210ba47d3cbb87, type: 2}
+  - OrderInView: 2
+    Heading:
+      m_Untranslated: 4 - Capturer une vidéo de votre projet
+    Text:
+      m_Untranslated: "Utilisez le package <b>Recorder</b> de Unity pour capturer et exporter des vidéos directement depuis l'éditeur."
+    Metadata: 
+    Url: 
+    Image: {fileID: 2800000, guid: a068b87e76f347c488d16c2f8a5fa6d8, type: 3}
+    Tutorial: {fileID: 11400000, guid: fdc5a6abbd8be5b418e60e3b625abc8e, type: 2}
+  - OrderInView: 4
+    Heading:
+      m_Untranslated: 5 - Partager votre projet
+    Text:
+      m_Untranslated: Partagez votre travail pour valider l'ensemble du Pathway.
+    Metadata: 
+    Url: 
+    Image: {fileID: 2800000, guid: e1797cada939dba44be74155a455e59c, type: 3}
+    Tutorial: {fileID: 11400000, guid: 7bd33c57b17823c4782b24dea1031faa, type: 2}

@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_4.3.10
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: Limiter les collisions au joueur uniquement
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 9
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 2800000, guid: 31107235378b844e5a4c2bdc406c7ada, type: 3}
+      m_VideoUrl: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/4.3%20-%20Collect%20the%20collectibles/4.3.10%20-%20Restrict%20collisions%20to%20the%20Player%20only%20-%20VIDEO.webm
+      m_Video: {fileID: 32900000, guid: 5b69f4d6321874ec19173e92689ae1ad, type: 3}
+      m_Media:
+        m_ContentType: 2
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/4.3%20-%20Collect%20the%20collectibles/4.3.10%20-%20Restrict%20collisions%20to%20the%20Player%20only%20-%20VIDEO.webm
+        m_AutoStart: 0
+        m_Loop: 0
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: "Lorsque vous répartissez des collectibles dans la pièce, vous avez peut-être remarqué quelque chose d’étrange : les collectibles disparaissent quand ils entrent en collision avec l’une des chaises ! Si vous n’avez pas encore constaté le problème, essayez de placer l’une des pattes d’une chaise ou le canapé sur l’un de vos collectibles, puis entrez en mode « Play ». Vous verrez que la chaise déclenche la destruction du collectible !\n\nPour corriger cela, vous devrez ajuster la logique du code afin que seul le joueur déclenche ces événements. La logique du script <b>Collectible</b> doit être : \u00AB Quand un objet avec un composant <b>Rigidbody</b> entre en collision avec moi, <b>SI cet objet est le joueur</b>, alors je me détruis et je génère un effet de particules. \u00BB\n\nPour ajouter cette logique, vous utiliserez une instruction if pour vérifier si une certaine condition est vraie, et si cette condition est vraie, continuer à exécuter le code. \n\nVous utiliserez également une fonctionnalité de Unity appelée <b>tags</b> pour identifier le GameObject du joueur."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "<b>1.</b>  Sélectionnez le GameObject du joueur, ouvrez le menu déroulant <b>Tag</b> en haut de la fenêtre <b>Inspector</b> et sélectionnez <b>Player</b> pour appliquer ce tag.\n\n<b>2.</b>  Dans le script <b>Collectible</b>, utilisez la touche <b>Entrée</b> (macOS : <b>Retour</b>) pour ajouter de l’espace au-dessus de la commande <b>Destroy</b> pour votre nouvelle instruction if. \n\n<b>Important :</b>  Regardez attentivement la vidéo de démonstration pour voir où placer ce code. Le placer dans la mauvaise section de votre script provoquera des erreurs. \n\n<b>3.</b>  Ajoutez le code d’instruction if suivant :\n\n           if (other.CompareTag(\"Player\")) {\n            \n           }\n\nN’oubliez pas que ce code définit les propriétés de ce collectible, donc \u201Cother\u201D désigne un autre objet qui est entré en collision avec celui-ci. Dans cette optique, voici comment vous pouvez lire le code ci-dessus :\n\n\u00AB Si le GameObject \u201Cother\u201D qui est entré en collision avec moi possède le tag <b>Player</b>, alors exécuter le code entre les accolades. \u00BB\n\n<b>Important :</b>  Il est important de placer les accolades et les majuscules exactement au bon endroit. \n\n<b>4.</b>  Sélectionnez le code <b>Destroy</b> et <b>Instantiate</b> sous votre instruction if, puis utilisez <b>Ctrl+X, Ctrl+V</b> (macOS : <b>Cmd+X, Cmd+V</b>) pour couper et coller le code dans l’espace entre les accolades de votre nouvelle instruction if. \n\nDésormais, ce code ne s’exécutera que si la condition de l’instruction if est remplie. \n\n<b>5.</b>  Enregistrez votre script et revenez à Unity.\n\n<b>6.</b>  Entrez en <b>Play</b> mode pour tester votre scène. \n\nSeul le joueur devrait maintenant être en mesure de déclencher l’effet de collecte."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

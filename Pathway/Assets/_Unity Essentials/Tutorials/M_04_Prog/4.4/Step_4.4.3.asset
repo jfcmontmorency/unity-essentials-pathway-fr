@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_4.4.3
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: 'Expert : Faire ouvrir la porte lorsque le joueur s’approche'
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 9
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 2800000, guid: d29fefbb3d8b8428ea34ebe4f67eb028, type: 3}
+      m_VideoUrl: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/4.C%20-%20Challenge/4.C.3%20-%20Medium%20-%20Make%20the%20door%20open%20when%20the%20player%20approaches_U6_V2.webm
+      m_Video: {fileID: 32900000, guid: 5b69f4d6321874ec19173e92689ae1ad, type: 3}
+      m_Media:
+        m_ContentType: 2
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/4.C%20-%20Challenge/4.C.3%20-%20Medium%20-%20Make%20the%20door%20open%20when%20the%20player%20approaches_U6_V2.webm
+        m_AutoStart: 0
+        m_Loop: 0
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: "Le joueur est actuellement coincé dans le salon. Cela ouvrirait tant de possibilités si le joueur pouvait ouvrir les portes et entrer dans d’autres pièces. Vous pourriez même relier le salon à la cuisine et à la chambre d’enfant et permettre au joueur d’explorer les trois environnements ! \n\nPour permettre au joueur d’ouvrir la porte, vous devrez ajouter un nouveau script qui utilise le système Animator de Unity. Vous ne vous en êtes peut-être pas rendu compte, mais vous pouvez en réalité créer des animations directement dans Unity et déclencher ensuite ces animations via des scripts. \n\nLe GameObject <b>Door</b> possède déjà un composant <b>Animator</b> avec une animation Door_Open qui lui est attachée. Vous devez ajouter le script qui indique à cette animation de démarrer lorsque le joueur entre dans une zone de déclenchement de la porte. \n\nCe défi optionnel est classé comme difficulté Moyenne."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "<b>1.</b>  Créez un nouveau script dans le dossier <b>Unity Essentials</b> > <b>Scripts</b> nommé \u201CDoorOpener\u201D. \n\n<b>Important :</b>  Le nom de ce script doit correspondre exactement au nom déclaré en haut de la classe dans l’extrait de code ci-dessous (DoorOpener). \n\n<b>2.</b>  Dans la Scene view, sélectionnez la porte sur le côté droit du salon, puis dans la Hierarchy window, assurez-vous d’avoir sélectionné le GameObject parent <b>Door</b> - et non les GameObjects enfants <b>DoorPanel</b> ou <b>DoorHandle</b>. \n\nLe GameObject parent est celui auquel le composant <b>Animator</b> est attaché. \n\n<b>3.</b>  Avec le GameObject <b>Door</b> sélectionné, cliquez sur <b>Add Component</b>, puis recherchez et ajoutez votre nouveau script <b>DoorOpener</b>. \n\n<b>4.</b>  Ouvrez le script <b>DoorOpener</b> dans votre éditeur de script, supprimez tout le code par défaut qu’il contient et remplacez-le en copiant-collant le code ci-dessous dans le script vide. \n\nN’hésitez pas à parcourir le code pour voir si vous pouvez le comprendre, avec l’aide des commentaires. Lorsque vous avez terminé, sauvegardez votre script et retournez dans le « Unity Editor ». \n\nLe script repose sur le fait que la porte dispose d’une zone de déclenchement qui détecte quand le joueur y est entré. \n\n<b>5.</b>  Avec le GameObject <b>Door</b> toujours sélectionné, ajoutez un nouveau composant <b>Box Collider</b>, puis activez la propriété <b>Is Trigger</b>.  \n\n<b>6.</b>  Dans le composant <b>Box Collider</b>, sélectionnez <b>Edit Collider</b> puis utilisez les contrôles de Collider dans la Scene view pour définir la taille et la position de la zone de déclenchement. \n\n<b>7.</b>  Entrez en mode <b>Play</b> pour tester votre jeu. \n\nLorsque le joueur entre dans la zone de déclenchement, la porte devrait s’ouvrir !"
+      m_CodeSample: "using UnityEngine;\r\n\r\n\r\npublic class DoorOpener : MonoBehaviour\r\n{\r\n  
+        private Animator doorAnimator;\r\n\r\n   void Start()\r\n   {\r\n       //
+        Get the Animator component attached to the same GameObject as this script\r\n      
+        doorAnimator = GetComponent<Animator>();\r\n   }\r\n\r\n   private void OnTriggerEnter(Collider
+        other)\r\n   {\r\n       // Check if the object entering the trigger is the
+        player (or another specified object)\r\n       if (other.CompareTag(\"Player\"))
+        // Make sure the player GameObject has the tag \"Player\"\r\n       {\r\n          
+        if (doorAnimator != null)\r\n           {\r\n               // Trigger the
+        Door_Open animation\r\n               doorAnimator.SetTrigger(\"Door_Open\");\r\n          
+        }\r\n       }\r\n   }\r\n}\r"
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

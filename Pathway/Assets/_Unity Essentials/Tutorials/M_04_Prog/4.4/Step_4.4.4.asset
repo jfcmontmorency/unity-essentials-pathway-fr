@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_4.4.4
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: 'Moyenne : Utiliser l’IA générative pour simuler le lever et le coucher du soleil'
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 9
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 2800000, guid: d29fefbb3d8b8428ea34ebe4f67eb028, type: 3}
+      m_VideoUrl: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/4.C%20-%20Challenge/4.C.4%20-%20Expert%20-%20Use%20generative%20AI%20to%20simulate%20sunrise%20and%20sunset_U6_V3.webm
+      m_Video: {fileID: 32900000, guid: 5b69f4d6321874ec19173e92689ae1ad, type: 3}
+      m_Media:
+        m_ContentType: 2
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/4.C%20-%20Challenge/4.C.4%20-%20Expert%20-%20Use%20generative%20AI%20to%20simulate%20sunrise%20and%20sunset_U6_V3.webm
+        m_AutoStart: 0
+        m_Loop: 0
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: "Vous seriez étonné de tout ce que vous pouvez accomplir avec l’aide de modèles de langage (LLMs) d’IA générative comme <a href=\"https://unity.com/features/ai\">Unity AI</a>, ChatGPT ou Claude. Ces outils sont particulièrement utiles pour générer du code relativement simple. Unity Muse est entraîné et affiné pour les questions spécifiques à Unity, donc il vous donnera probablement les résultats les plus fiables, mais les autres LLMs fonctionneront également très bien. \n\nDans ce défi de niveau Expert, vous utiliserez l’un de ces outils pour générer un script qui fait tourner lentement la <b>Directional Light</b>, simulant un cycle jour-nuit dans votre scène.\n\nCe défi optionnel est classé comme difficulté Expert."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "<b>1.</b>  Rendez-vous sur l’outil d’IA générative de votre choix et entrez une invite similaire à celle ci-dessous : \n\n\u201CCréez un script pour Unity que je peux ajouter à ma <b>Directional Light</b> pour faire tourner lentement la lumière afin de simuler le passage de la journée. La durée réelle en secondes pour qu’une journée s’écoule doit être une variable modifiable dans la fenêtre <b>Inspector</b>.\u201D\n\n<b>2.</b>  Dans le script généré, repérez la ligne de déclaration de classe en haut du script qui indique : \u201Cpublic class [SCRIPT_NAME] : MonoBehaviour.\u201D \n\n[SCRIPT_NAME] est le nom que vous devrez donner à votre script. Celui généré pour vous sera probablement différent du nom du script dans l’exemple !\n\n<b>3.</b>  Dans la Project window, créez un nouveau script et donnez-lui le nom de script approprié, puis appliquez-le au GameObject <b>Directional Light</b> dans votre scène. \n\n<b>Important :</b>  Le nom de votre script dans la Project window et le nom déclaré dans le script dans la déclaration de classe (\u201Cpublic class [SCRIPT_NAME]\u201D) doivent correspondre exactement ! Sinon, votre projet affichera une erreur dans la console.\n\n<b>4.</b>  Ouvrez le script et remplacez le code par défaut par le code généré par l’IA. Sauvegardez le script et retournez dans l’Editor. \n\n<b>5.</b>  Dans la fenêtre <b>Inspector</b>, une nouvelle variable devrait vous permettre de contrôler le temps nécessaire pour qu’une journée complète s’écoule. Faites passer la journée rapidement à des fins de test.\n\n<b>6.</b>  Entrez en mode <b>Play</b> pour tester votre nouvelle fonctionnalité de rotation du soleil. \n\nSi quelque chose ne fonctionne pas, expliquez ce qui se passe à l’outil d’IA et voyez si l’IA peut résoudre le problème !"
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_3.2.4
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: 'Expert : Expérimenter avec les zones de réverbération'
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 9
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 2800000, guid: d29fefbb3d8b8428ea34ebe4f67eb028, type: 3}
+      m_VideoUrl: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/3.C%20-%20Challenge/3.C.4%20-%20Expert%20-%20Experiment%20with%20Reverb%20Zones.webm
+      m_Video: {fileID: 32900000, guid: 5b69f4d6321874ec19173e92689ae1ad, type: 3}
+      m_Media:
+        m_ContentType: 2
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/3.C%20-%20Challenge/3.C.4%20-%20Expert%20-%20Experiment%20with%20Reverb%20Zones.webm
+        m_AutoStart: 0
+        m_Loop: 0
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: "Une zone de réverbération dans Unity est un effet audio spatial qui simule\n          la façon dont le son se réfléchit et se réverbère dans un espace physique, des cavernes qui font écho\n          aux salles insonorisées rembourrées. \n\nBien qu’il ne soit pas absolument nécessaire\n          d’ajouter une zone de réverbération dans cette scène en particulier, il est très intéressant de voir comment\n          elles fonctionnent et d’expérimenter avec différents presets de zone de réverbération.\n\nCe défi optionnel est classé comme difficulté Expert. "
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "<b>1.</b>  Dans la fenêtre <b>Hierarchy</b>, faites un clic droit et\n          sélectionnez <b>Audio</b> > <b>Audio Reverb Zone</b> pour créer une nouvelle Audio Reverb\n          Zone. Cela ajoutera un composant <b>Audio Reverb Zone</b> à un nouveau GameObject\n          dans votre scène.\n\n<b>2.</b>  Le composant <b>Audio Reverb Zone</b> sélectionné, utilisez l’outil <b>Move</b>\n          pour positionner la zone de réverbération au centre\n          de la cuisine.\n\n<b>3.</b>  Dans le composant <b>Audio Reverb Zone</b>\n          dans la fenêtre <b>Inspector</b>, repérez le menu déroulant <b>Reverb Preset</b>. \n\n<b>4.</b>  Entrez en mode « Play » et expérimentez avec certains des presets\n          tels que Concert Hall, Cave, Underwater et d’autres. \n\nObservez comment tous\n          les curseurs sous le preset changent à chaque sélection.\n\n<b>5.</b> \n          Pendant vos tests, déplacez-vous dans et hors de la zone de réverbération pour entendre comment\n          l’audio change avec la distance.\n\n<b>6.</b>  Quittez le mode « Play » et appliquez\n          le preset souhaité. \n\nVous voudrez probablement simplement utiliser le preset <b>Room</b>\n          pour le son le plus naturel. Vous pouvez également sélectionner le preset <b>User</b>\n          pour personnaliser les propriétés de réverbération (telles que le temps de décroissance,\n          la densité et la diffusion), mais celles-ci sont assez complexes et dépassent le cadre\n          de ce cours."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

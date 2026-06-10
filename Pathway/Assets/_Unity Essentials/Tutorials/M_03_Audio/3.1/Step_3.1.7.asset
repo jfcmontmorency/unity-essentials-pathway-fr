@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_3.1.7
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: Ajouter des sons d'oiseaux aléatoires à l'extérieur
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 9
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/3.1%20-%20Create%20an%20Immersive%20Soundscape/3.1.7%20-%20Add%20Random%20Bird%20Sounds%20Outside%20-%20VIDEO_U6_V2.webm
+      m_Video: {fileID: 32900000, guid: 5b69f4d6321874ec19173e92689ae1ad, type: 3}
+      m_Media:
+        m_ContentType: 2
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/3.1%20-%20Create%20an%20Immersive%20Soundscape/3.1.7%20-%20Add%20Random%20Bird%20Sounds%20Outside%20-%20VIDEO_U6_V2.webm
+        m_AutoStart: 0
+        m_Loop: 0
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: "Pour enrichir davantage l'ambiance sonore de votre scène de cuisine,\n          vous allez ensuite ajouter le son ambiant d'oiseaux qui gazouillent à l'extérieur. \n\nVous\n          obtiendrez cet effet en positionnant des <b>Audio Sources</b> à l'extérieur de la cuisine,\n          par exemple près d'une fenêtre ou dans un espace extérieur adjacent, et en utilisant un script\n          personnalisé pour jouer des sons de gazouillis d'oiseaux à des intervalles aléatoires. \n\nCe\n          caractère aléatoire imite le comportement naturel des oiseaux, rendant la scène plus immersive et\n          réaliste."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "<b>1.</b>  Créez un nouvel <b>Audio Source</b> dans votre scène et positionnez-le là où vous souhaitez que le son d'un oiseau prenne naissance, par exemple à l'extérieur d'une fenêtre ou près d'un arbre imaginaire.\n\n<b>2.</b>  Renommez cet <b>Audio Source</b> avec un nom descriptif, comme « Bird_1 ».\n\n<b>3.</b> Assignez le son <b>SFX_Bird_1</b> comme <b>Audio Clip</b> de la source, puis assurez-vous de régler le <b>Spatial Blend</b> sur <b>1.0</b> (3D complet).\n\n<b>4.</b>  Pour éviter que le son de l'oiseau se joue immédiatement au chargement de la scène, désactivez la propriété <b>Play on Awake</b>.\n\n<b>5.</b>  Sélectionnez <b>Add Component</b>, puis recherchez et ajoutez un composant nommé « Play Sound at Random Intervals ».\n\nNous avons fourni ce script simple afin que vous puissiez jouer un clip audio à des intervalles de temps aléatoires. Si vous le souhaitez, ajustez les propriétés pour modifier les durées minimale et maximale en secondes.\n\n<b>6.</b> Entrez en mode <b>Play</b> pour entendre l'oiseau gazouiller à des intervalles aléatoires.\n\n<b>7.</b> Dupliquez cet <b>Audio Source</b> pour ajouter des oiseaux supplémentaires. Renommez chaque <b>Audio Source</b> en conséquence (par exemple, « Bird_2 », « Bird_3 », etc.) et positionnez-les à différents endroits autour de l'extérieur de la cuisine.\n\n<b>8.</b>  Pour chaque nouvelle source de son d'oiseau, choisissez un gazouillis différent afin de varier l'ambiance sonore.\n\n<b>9.</b>  Entrez en mode <b>Play</b> pour apprécier le niveau d'immersion apporté à la scène par cet audio ambiant aux sonorités naturelles.\n\n<b>10.</b>  Sauvegardez votre scène."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

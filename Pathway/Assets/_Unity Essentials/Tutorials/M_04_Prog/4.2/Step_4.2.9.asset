@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_4.2.9
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: Réviser et passer au tutoriel suivant
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 6
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 32900000, guid: 40d96c2562ea6444ebd8d9224fa334ab, type: 3}
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: "Félicitations pour avoir écrit votre première ligne de code pour faire pivoter le collectible autour de l’axe Y ! \n\nVoici quelques-unes des choses que vous avez apprises en chemin :\n\n\u2022 Expliquer les instructions <b>using</b> au début d’un script Unity. (<a href='https://docs.unity3d.com/Manual/Namespaces.html?utm_source=learnTPOCi'>plus</a>)\n\u2022 Identifier une déclaration de classe dans un script. (<a href='https://docs.unity3d.com/Manual/Namespaces.html?utm_source=learnTPOCi'>plus</a>)\n\u2022 Expliquer la classe MonoBehaviour dans les scripts Unity. (<a href='https://docs.unity3d.com/Manual/class-MonoBehaviour.html?utm_source=learnTPOCi'>plus</a>)\n\u2022 Expliquer la méthode <b>Start</b> et la méthode <b>Update</b> dans un script Unity. (<a href='https://docs.unity3d.com/Manual/CreatingAndUsingScripts.html?utm_source=learnTPOCi'>plus</a>)\n\u2022 Appeler une fonction transform dans la méthode <b>Update</b> pour transformer un GameObject au fil du temps. (<a href='https://docs.unity3d.com/Manual/EventFunctions.html?utm_source=learnTPOCi'>plus</a>)\n\u2022 Appliquer les types de données corrects dans le code, notamment les entiers et les floats.\n\u2022 Déclarer de nouvelles variables personnalisées dans un script. (<a href='https://docs.unity3d.com/Manual/VariablesAndTheInspector.html?utm_source=learnTPOCi'>plus</a>)\n\u2022 Expliquer le comportement des variables publiques d’un script dans Unity. (<a href='https://docs.unity3d.com/Manual/VariablesAndTheInspector.html?utm_source=learnTPOCi'>plus</a>)\n\u2022 Décrire les conventions de nommage courantes, notamment PascalCase et camelCase.\n\u2022 Appliquer les conventions de nommage correctes aux variables et aux méthodes.\n"
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "Passez au tutoriel suivant, dans lequel vous finaliserez les fonctionnalités du salon. Vous ajouterez du code supplémentaire pour permettre au joueur de ramasser l’objet collectible. Ensuite, vous disposerez d’autres collectibles dans la pièce."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

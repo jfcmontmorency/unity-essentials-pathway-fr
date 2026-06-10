@@ -1,0 +1,180 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_4.1.7
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: Copier-coller du code et enregistrer
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 9
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/4.1%20-%20Add%20a%20movement%20script/4.1.7%20-%20Copy%20and%20Paste%20code%20and%20save%20-%20VIDEO.webm
+      m_Video: {fileID: 32900000, guid: 5b69f4d6321874ec19173e92689ae1ad, type: 3}
+      m_Media:
+        m_ContentType: 2
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/4.1%20-%20Add%20a%20movement%20script/4.1.7%20-%20Copy%20and%20Paste%20code%20and%20save%20-%20VIDEO.webm
+        m_AutoStart: 0
+        m_Loop: 0
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: "Dans cette étape, vous allez insuffler de la vie à votre personnage joueur en ajoutant du code pré-écrit au script <b>PlayerController</b>. Ce code contient la logique de déplacement du joueur. \n\nPour commencer, vous copierez et collerez tout le code d'un script terminé, en remplaçant intégralement le code déjà présent dans votre script. Plus tard, vous prendrez plus de temps pour comprendre le code et l'écrire ligne par ligne. \n\nCopier-coller du code, puis l'ajuster, fait en réalité partie intégrante du flux de travail de tout développeur professionnel\u00a0!"
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "<b>1.</b>  Dans votre IDE, dans le fichier <b>PlayerController.cs</b>, sélectionnez tout le code en cliquant et en faisant glisser votre curseur, ou en appuyant sur <b>Ctrl+A</b> (macOS&nbsp;: <b>Cmd+A</b>), puis supprimez-le entièrement. \n\n<b>2.</b>  Sélectionnez tout le code ci-dessous, puis copiez-le avec <b>Ctrl+C</b> (macOS&nbsp;: <b>Cmd+C</b>).\n\n<b>Remarque&nbsp;:</b>  Vous pouvez également utiliser le bouton <b>Copy Code Sample</b> situé dans le coin supérieur droit de l'exemple de code. \n\n<b>3.</b> Dans l'éditeur de script, collez ce code dans votre script <b>PlayerController</b> désormais vide avec <b>Ctrl+V</b> (macOS&nbsp;: <b>Cmd+V</b>).\n\n<b>4.</b>  Enregistrez vos modifications en appuyant sur <b>Ctrl+S</b> (macOS&nbsp;: <b>Cmd+S</b>).\n\nVotre code ne devrait comporter aucune erreur (soulignements rouges). Le cas échéant, assurez-vous que le nom du script <b>PlayerController</b> est correctement orthographié dans la fenêtre Project. \n\n<b>5.</b>  Dans l'Unity Editor, passez en mode « Play ». \n\n<b>6.</b> Déplacez le joueur avec les touches fléchées ou les touches WASD. \n\nSi votre joueur ne se déplace pas comme prévu, quittez le mode « Play » et vérifiez le script pour détecter d'éventuelles erreurs, et assurez-vous de l'enregistrer. S'il y a des erreurs, essayez de supprimer tout le code à nouveau et de le recoller, puis enregistrez-le de nouveau.\n\nSi vous en avez envie, parcourez le code et les commentaires (les lignes commençant par deux barres obliques) pour voir si vous pouvez en comprendre une partie."
+      m_CodeSample: "using UnityEngine;\nusing UnityEngine.InputSystem; \n\n/// <summary>\n///
+        Moves forward/backward and rotates with WASD/Arrow keys.\n/// </summary>\npublic
+        class PlayerController : MonoBehaviour\n{\n    [Tooltip(\"Forward/back speed
+        (units/sec).\")]\n    public float speed = 5.0f;\n\n    [Tooltip(\"Turn speed
+        (degrees/sec).\")]\n    public float rotationSpeed = 120.0f;\n\n    private
+        Rigidbody rb; \n\n    private void Start()\n    {\n        rb = GetComponent<Rigidbody>();\n       
+        if (rb == null) Debug.LogWarning(\"PlayerController needs a Rigidbody.\");\n   
+        }\n\n    private void FixedUpdate() \n    {\n        Vector2 moveInput =
+        Vector2.zero;\n\n        // Forward/backward\n        if (Keyboard.current.wKey.isPressed
+        || Keyboard.current.upArrowKey.isPressed)   moveInput.y = 1f;\n        if
+        (Keyboard.current.sKey.isPressed || Keyboard.current.downArrowKey.isPressed)
+        moveInput.y = -1f;\n\n        // Left/right (rotation)\n        if (Keyboard.current.aKey.isPressed
+        || Keyboard.current.leftArrowKey.isPressed) moveInput.x = -1f;\n        if
+        (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)moveInput.x
+        = 1f;\n\n        // Move in facing direction \n        Vector3 movement =
+        transform.forward * moveInput.y * speed * Time.fixedDeltaTime;\n        rb.MovePosition(rb.position
+        + movement);\n\n        // Y-axis rotation (invert when going backwards)\n       
+        float turnDirection = moveInput.x;\n        if (moveInput.y < 0)\n           
+        turnDirection = -turnDirection;\n\n        float turn = turnDirection * rotationSpeed
+        * Time.fixedDeltaTime;\n        Quaternion turnRotation = Quaternion.Euler(0f,
+        turn, 0f);\n        rb.MoveRotation(rb.rotation * turnRotation);\n    }\n}\n"
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

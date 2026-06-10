@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_5.2.4
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: Rendre les meubles poussables
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 9
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 2800000, guid: 6490f2b8e1c874f75af6576dba860cb1, type: 3}
+      m_VideoUrl: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/5.2%20-%20Complete%20your%202D%20Game/5.2.4%20-%20Make%20the%20furniture%20pushable%20-%20VIDEO.webm
+      m_Video: {fileID: 32900000, guid: 5b69f4d6321874ec19173e92689ae1ad, type: 3}
+      m_Media:
+        m_ContentType: 2
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/5.2%20-%20Complete%20your%202D%20Game/5.2.4%20-%20Make%20the%20furniture%20pushable%20-%20VIDEO.webm
+        m_AutoStart: 0
+        m_Loop: 0
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: Si vous testez votre scène maintenant, le joueur pourra se déplacer à travers les meubles comme un fantôme. Tout comme pour le joueur, ces objets de mobilier physiques ont besoin de composants <b>2D Collider</b> et <b>2D Rigidbody</b> pour entrer en collision et se déplacer comme prévu.
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "<b>1.</b>  Dans la fenêtre <b>Hierarchy</b>, sélectionnez tous les objets de mobilier, sans inclure les tapis, en maintenant <b>Shift</b> ou <b>Ctrl</b> (macOS : <b>Cmd</b>) pour sélectionner plusieurs objets à la fois. \n\n<b>2.</b>  Avec tous les meubles sélectionnés, allez dans la fenêtre <b>Inspector</b> et cliquez sur <b>Add Component.</b> Recherchez et ajoutez un composant <b>Rigidbody 2D</b> à chaque objet sélectionné.\n\n<b>3.</b>  Définissez le <b>Gravity Scale</b> de chaque composant <b>Rigidbody 2D</b> à <b>0</b> pour empêcher les meubles de tomber vers le bas de la scène.\n\n<b>4.</b>  Avec tous les meubles toujours sélectionnés, cliquez de nouveau sur <b>Add Component</b> et recherchez <b>Box Collider 2D.</b> Ajoutez ce composant pour introduire la détection de collision à chaque meuble.\n\nSi vous avez ajouté des meubles circulaires (comme la lampe ou la plante), vous devrez remplacer le composant <b>Box Collider 2D</b> par un composant <b>Circle Collider 2D</b> qui représente plus fidèlement leur forme. \n\n<b>5.</b>  Sélectionnez l’un de vos sprites de mobilier circulaire et localisez son composant <b>Box Collider 2D</b>. Faites un clic droit sur le nom du composant ou sélectionnez son menu <b>More</b> (<b>\u22EE</b>), cliquez sur <b>Remove Component,</b> puis ajoutez un nouveau composant <b>Circle Collider 2D</b> à la place.\n\n<b>6.</b>  Testez la scène en entrant en mode <b>Play</b>. \n\nRemarquez comment les objets entrent désormais en collision les uns avec les autres et avec le joueur, mais glissent comme sur de la glace. Vous affinerez leurs propriétés physiques à l’étape suivante pour rendre les choses plus réalistes."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

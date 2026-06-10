@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff771ccdf4150419d9ff4d342b069aae, type: 3}
+  m_Name: Step_2.5.4
+  m_EditorClassIdentifier: 
+  Title:
+    m_Untranslated: 'Expert : Ajouter et encadrer des œuvres d’art personnalisées'
+  m_Paragraphs:
+    m_Items:
+    - m_Type: 9
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: 
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/2.C%20-%20Challenge/2.C.4%20-%20Expert%20-%20Add%20and%20frame%20custom%20artwork%20.webm
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 2
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: https://storage.googleapis.com/learn-media-public/Essentials-Pathway/2.C%20-%20Challenge/2.C.4%20-%20Expert%20-%20Add%20and%20frame%20custom%20artwork%20.webm
+        m_AutoStart: 0
+        m_Loop: 0
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 0
+      Title:
+        m_Untranslated: 
+      Text:
+        m_Untranslated: "Ce défi optionnel est classifié comme difficulté Expert. Si cela vous intéresse, continuez à lire. Sinon, passez à l'étape suivante.  \n\nCette pièce est encore un peu terne - elle bénéficierait grandement de quelques œuvres d'art personnalisées. En ajoutant des œuvres d'art, vous pouvez également personnaliser davantage cette pièce et en faire la vôtre.\n\nPour accomplir cela, vous devrez créer un canevas vierge à l'aide d'un quad primitif, puis importer et appliquer une image de votre choix comme Material du quad. Enfin, vous lui donnerez un aspect plus soigné avec un cadre."
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+    - m_Type: 1
+      Title:
+        m_Untranslated: Instructions
+      Text:
+        m_Untranslated: "<b>1.</b>  Faites un clic droit dans la fenêtre <b>Hierarchy</b>, sélectionnez <b>3D Object</b> > <b>Quad</b> pour créer un objet plat unilatéral.\n\n<b>2.</b> Dans le composant <b>Transform</b> du quad, réglez la valeur de rotation <b>Y</b> à <b>90</b> afin qu'il soit plaqué contre le mur (ou un autre multiple de 90, selon le mur sur lequel vous souhaitez le placer), puis positionnez-le contre un mur à l'aide de l'outil <b>Move</b>.\n\n<b>3.</b>  Trouvez ou créez une image à utiliser pour votre œuvre d'art. \n\nSi vous n'en avez pas en tête, utilisez-en une depuis l'un des liens ci-dessous en ouvrant le lien, en faisant un clic droit sur l'image et en sélectionnant <b>Save Image As… :</b>\n\u2022 <a href=\"https://unity-connect-prd.storage.googleapis.com/20190411/learn/images/2c2068e0-dc6c-4661-bff7-21f9059d3775_3DBeginner_AssetStore_SocialMedia.png\">John Lemon</a>\n\u2022 <a href=\"https://unity-connect-prd.storage.googleapis.com/20190808/learn/images/b8fc4d22-6741-437f-998f-df4d04bfed52_BigCactus2_AssetStore_SocialMedia.jpg\">Big Cactus</a>\n\u2022 <a href=\"https://unity-connect-prd.storage.googleapis.com/20230413/learn/images/da6c7837-79c6-411c-bbc4-e56e94b42766_Game_Jam_Start_Blue_2.jpg\">Game Jam Race</a>\n\n<b>4.</b>  Créez un nouveau Material dans le dossier <b>My Materials</b> nommé \u201CArt_Mat\u201D et appliquez-le à votre Quad GameObject. \n\n<b>5.</b>  Pour importer l'image choisie dans votre projet, faites glisser le fichier image depuis votre explorateur de fichiers dans le dossier <b>My Materials</b> dans la fenêtre <b>Project</b>. \n\nCette action créera une nouvelle copie du fichier image dans le dossier de votre projet Unity. \n\n<b>6.</b>  Dans la section <b>Surface Inputs</b> de la fenêtre <b>Inspector</b> de votre Art_Mat, pour la propriété <b>Base Map</b>, utilisez le sélecteur <b>Object</b> (<b>\u2299</b>) pour sélectionner votre image. \n\n<b>7.</b>  Ajustez l'échelle du Quad GameObject si nécessaire pour éviter toute distorsion de l'image. \n\nVous voudrez probablement étirer le canevas pour le rendre plus large. \n\n<b>8.</b>  Dupliquez le Quad (<b>Ctrl+D</b> (macOS : <b>Cmd+D</b>)), renommez le doublon « Frame », et faites-en un GameObject enfant du Quad GameObject. \n\n<b>9.</b> Ajustez l'échelle du GameObject <b>Frame</b> à <b>1.1</b> sur tous les axes pour l'agrandir légèrement par rapport à l'œuvre, puis repositionnez-le derrière l'autre Quad GameObject pour vous assurer qu'il ne bloque pas l'œuvre.\n\n<b>10.</b>  Créez un nouveau Material dans le dossier « My Materials », nommez-le d'après la couleur de cadre choisie, réglez la <b>Base Map</b> sur une belle couleur de cadre, et appliquez ce Material au cadre pour finaliser l'apparence du cadre.\n\nSi vous le souhaitez, vous pouvez créer des œuvres d'art supplémentaires en suivant les mêmes étapes ci-dessus !"
+      m_CodeSample: 
+      m_PostInstructionImage: {fileID: 0}
+      m_Tutorial: {fileID: 0}
+      m_Image: {fileID: 0}
+      m_VideoUrl: 
+      m_Video: {fileID: 0}
+      m_Media:
+        m_ContentType: 0
+        m_Image: {fileID: 0}
+        m_VideoClip: {fileID: 0}
+        m_Url: 
+        m_AutoStart: 1
+        m_Loop: 1
+      m_CriteriaCompletion: 0
+      m_Criteria:
+        m_Items: []
+      m_MaskingSettings:
+        m_MaskingEnabled: 0
+        m_UnmaskedViews: []
+      m_Summary: 
+      m_Description: 
+      m_InstructionBoxTitle: 
+      m_InstructionText: 
+      m_TutorialButtonText: 
+  m_CameraSettings:
+    m_CameraMode: 0
+    m_FocusMode: 0
+    m_Orthographic: 0
+    m_Size: 0
+    m_Pivot: {x: 0, y: 0, z: 0}
+    m_Rotation: {x: 0, y: 0, z: 0, w: 0}
+    m_FrameObject:
+      m_SceneGuid: 
+      m_GameObjectGuid: 
+      m_SerializedComponentType:
+        m_TypeName: 
+      m_ComponentIndex: 0
+      m_AssetObject: {fileID: 0}
+      m_Prefab: {fileID: 0}
+    m_Enabled: 0
+  NextButton:
+    m_Untranslated: Suivant
+  DoneButton:
+    m_Untranslated: Terminé
+  m_CompletedSound: {fileID: 0}
+  m_FaqEntries: []
+  m_AutoAdvance: 0
+  Showing:
+    m_PersistentCalls:
+      m_Calls: []
+  Shown:
+    m_PersistentCalls:
+      m_Calls: []
+  Staying:
+    m_PersistentCalls:
+      m_Calls: []
+  CriteriaValidated:
+    m_PersistentCalls:
+      m_Calls: []
+  MaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  NonMaskingSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforePageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnAfterPageShown:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnTutorialPageStay:
+    m_PersistentCalls:
+      m_Calls: []
+  m_OnBeforeTutorialQuit:
+    m_PersistentCalls:
+      m_Calls: []
+  m_NextButton: Suivant
+  m_DoneButton: Terminé

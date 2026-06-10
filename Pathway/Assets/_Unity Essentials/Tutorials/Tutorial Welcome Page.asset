@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0885f594ab85594caa28e1a96cbe0d8, type: 3}
+  m_Name: Tutorial Welcome Page
+  m_EditorClassIdentifier: 
+  Modified:
+    m_PersistentCalls:
+      m_Calls: []
+  m_MaskEditor: 1
+  m_Image: {fileID: 2800000, guid: a888d6f61be9acc41812d88871d8a40e, type: 3}
+  m_HeaderContent:
+    m_ContentType: 0
+    m_Image: {fileID: 2800000, guid: a888d6f61be9acc41812d88871d8a40e, type: 3}
+    m_VideoClip: {fileID: 0}
+    m_Url: 
+    m_AutoStart: 1
+    m_Loop: 1
+  m_WindowTitle:
+    m_Untranslated: Projet guidé Unity Essentials
+  m_Title:
+    m_Untranslated: Bienvenue dans le projet « Pathway Unity Essentials » !
+  m_Description:
+    m_Untranslated: "Conçu pour toute personne débutant avec Unity, ce parcours d’apprentissage guidé est votre premier pas vers la création en toute confiance dans le « Unity Editor » et la concrétisation de vos visions. \nDans ce Pathway d’apprentissage, vous concevrez différentes pièces d’une maison, en apprenant les bases d’un ensemble de compétences clés à mesure que vous terminez chaque pièce. Vous aborderez ces compétences dans l’ordre suivant :\n\n<b>1. Interface Unity :</b> \nExplorez une scène de terrain de jeu et concevez une fresque pour vous familiariser avec l’interface Unity.\n\n<b>2. 3D :</b> \nConcevez une chambre d’enfant avec une balle rebondissante et une tour de blocs de construction qui s’effondrent. \n\n<b>3. Audio :</b> \nAjoutez des sons immersifs à une scène de cuisine avec différents types de sources audio.\n\n<b>4. Intro au code :</b> \nAjoutez du code pour qu’un personnage joueur puisse explorer un salon et collecter des objets. \n\n<b>5. 2D :</b> \nCréez un mini-jeu en vue de dessus similaire à l’expérience du salon en 3D, mais en 2D.\n\n<b>6. Publication :</b> \nAssemblez toutes vos scènes en un projet de portfolio cohérent que vous pourrez partager avec d’autres. \n\nPrêt·e à commencer ? "
+  m_Buttons:
+  - Text:
+      m_Untranslated: Fermer
+    Tooltip:
+      m_Untranslated: 
+    OnClick:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 11400000}
+          m_TargetAssemblyTypeName: Unity.Tutorials.Core.Editor.TutorialWelcomePage,
+            Unity.Tutorials.Core.Editor
+          m_MethodName: CloseCurrentModalDialog
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 1
+  - Text:
+      m_Untranslated: Démarrer la mission 1
+    Tooltip:
+      m_Untranslated: 
+    OnClick:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 11400000}
+          m_TargetAssemblyTypeName: Unity.Tutorials.Core.Editor.TutorialWelcomePage,
+            Unity.Tutorials.Core.Editor
+          m_MethodName: CloseCurrentModalDialog
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 1
+        - m_Target: {fileID: 11400000, guid: 801cf8a0e199669469d6ab016c592df7, type: 2}
+          m_TargetAssemblyTypeName: Unity.Tutorials.Core.Editor.TutorialContainer,
+            Unity.Tutorials.Core.Editor
+          m_MethodName: HighlightTutorialWindow
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 1
